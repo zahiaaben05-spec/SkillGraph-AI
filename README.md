@@ -572,18 +572,27 @@ Several limitations should be considered when interpreting the project's results
 
 ## 🔮 Future Improvements
 
-Potential directions for further development include:
+- Expand the dataset with additional job sources.
+- Improve multilingual skill extraction for Arabic, French, and English.
+- Integrate external labor market indicators.
+- Improve recommendation evaluation with human feedback.
+- Expand the knowledge graph with education, certifications, and occupations.
+- Deploy the language model through a scalable hosted inference service.
+- Develop personalized career pathways and learning recommendations.
 
-- Expanding the dataset with additional authorized job sources.
-- Improving multilingual skill extraction for Arabic, French, and English.
-- Integrating external labor market indicators.
-- Improving skill normalization and synonym detection.
-- Expanding the Knowledge Graph with education, certifications, and occupational taxonomies.
-- Evaluating recommendations with larger human-validated datasets.
-- Improving personalized career pathways and learning recommendations.
-- Exploring more advanced graph analytics.
-- Enhancing the scalability and monitoring of the AI assistant.
+## 📸 Application Screenshots
 
+### Dashboard Overview
+![Dashboard](assets/dashboard_overview.png)
+
+### Skills Intelligence
+![Skills Intelligence](assets/skills_intelligence.png)
+
+### Neo4j Knowledge Graph
+![Neo4j Graph](assets/neo4j_graph.png)
+
+### AI Career Assistant
+![AI Career Assistant](assets/ai_career_assistant.png)
 ---
 
 ## 👩‍💻 Author
