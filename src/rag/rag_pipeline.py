@@ -1,9 +1,12 @@
-import requests
+import os
+from google import genai
+from google.genai import types
+
 from src.rag.hybrid_retrieval import HybridRetriever
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "qwen2.5:1.5b"
+
 DEFAULT_TOP_K = 5
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 
 class SkillGraphRAG:
@@ -143,7 +146,7 @@ Source URL:
         return "\n".join(context)
 
     # --------------------------------------------------
-    # 4. GENERATE ANSWER
+    # 4. GENERATE ANSWER WITH GEMINI
     # --------------------------------------------------
 
     def generate_answer(self, question, context):
@@ -232,29 +235,37 @@ RETRIEVED JOB INFORMATION:
 Now produce an accurate, concise and evidence-based answer.
 """
 
-        payload = {
-            "model": MODEL_NAME,
-            "prompt": prompt,
-            "stream": False,
-            "options": {
-                "temperature": 0.1
-            }
-        }
+        # Get API key from Streamlit Secrets or local environment
+        api_key = None
 
-        response = requests.post(
-            OLLAMA_URL,
-            json=payload,
-            timeout=180
+        try:
+            import streamlit as st
+            api_key = st.secrets.get("GEMINI_API_KEY")
+        except Exception:
+            api_key = os.getenv("GEMINI_API_KEY")
+
+        if not api_key:
+            raise ValueError(
+                "GEMINI_API_KEY is missing. "
+                "Configure it in Streamlit Secrets or local environment."
+            )
+
+        # Initialize Gemini client
+        client = genai.Client(api_key=api_key)
+
+        # Generate grounded answer
+        response = client.models.generate_content(
+            model=MODEL_NAME,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                temperature=0.1
+            )
         )
 
-        response.raise_for_status()
+        if not response.text:
+            return "Gemini returned an empty response."
 
-        data = response.json()
-
-        return data.get(
-            "response",
-            "The language model returned an empty response."
-        ).strip()
+        return response.text.strip()
 
     # --------------------------------------------------
     # 5. MAIN ASK FUNCTION
@@ -310,7 +321,7 @@ Now produce an accurate, concise and evidence-based answer.
         )
 
         # Generate answer
-        print("\nGenerating grounded answer with Qwen...")
+        print("\nGenerating grounded answer with Gemini...")
 
         answer = self.generate_answer(
             question,

@@ -447,7 +447,9 @@ def render_rag_job_cards(jobs, key_prefix="rag"):
         return
 
     for index, job in enumerate(jobs, 1):
-        title = html.escape(str(job.get("title") or "Untitled offer"))
+        title = html.escape(
+         str(job.get("job_title") or job.get("title") or "Untitled offer")
+        )
         company = html.escape(str(job.get("company") or "Not specified"))
         location = html.escape(str(job.get("location") or "Not specified"))
         sector = html.escape(str(job.get("sector") or "Not specified"))
@@ -458,7 +460,7 @@ def render_rag_job_cards(jobs, key_prefix="rag"):
             for skill in skills
         )
 
-        similarity = job.get("vector_similarity")
+        similarity = job.get("vector_score")
         score_text = (
             f"Semantic similarity: {similarity:.3f}"
             if isinstance(similarity, (int, float))
@@ -1254,7 +1256,7 @@ elif page == "AI Career Assistant":
         <div class="assistant-tech">
             <span>NEO4J KNOWLEDGE GRAPH</span>
             <span>SEMANTIC VECTOR SEARCH</span>
-            <span>LOCAL AI · QWEN</span>
+            <span>GOOGLE GEMINI API</span>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -1371,8 +1373,8 @@ elif page == "AI Career Assistant":
         except Exception as exc:
             error_message = (
                 f"I could not connect to the Hybrid RAG pipeline: {exc}\n\n"
-                "Please check that Neo4j Aura is reachable, Ollama is running, "
-                "and the configured Qwen model is installed."
+                "Please check that Neo4j Aura is reachable and "
+                "that the GEMINI_API_KEY is correctly configured."
             )
             with st.chat_message("assistant"):
                 st.error(error_message)

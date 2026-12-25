@@ -13,3 +13,4 @@ networkx
 matplotlib
 seaborn
 beautifulsoup4
+google-genai
