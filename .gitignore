@@ -1,0 +1,45 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Sensitive or unpublished datasets
+data/
+reports/
+
+# Model and embedding artifacts
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+src/collection/
