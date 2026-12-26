@@ -569,7 +569,13 @@ Several limitations should be considered when interpreting the project's results
 - AI responses depend on the quality and relevance of the retrieved context.
 
 ---
+## 📄 Project Report
 
+The complete technical and methodological report of SkillGraph AI V3 is available below:
+
+📘 [Download the Full Project Report (PDF)](rapport/SkillGraph_AI_Rapport.pdf)
+
+---
 ## 🔮 Future Improvements
 
 - Expand the dataset with additional job sources.
