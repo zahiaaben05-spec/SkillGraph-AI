@@ -1,0 +1,2 @@
+Variable,Chi_Square,Degrees_of_Freedom,P_Value,Cramers_V,Minimum_Expected,Percent_Expected_Below_5,Assumptions_Acceptable
+sector,217.57156939280276,35,3.135744272589571e-28,0.09675839967020251,4.3713188220230474,6.25,True

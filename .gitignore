@@ -28,7 +28,11 @@ __pycache__/
 
 # Sensitive or unpublished datasets
 data/
-reports/
+reports/*
+!reports/figures/
+!reports/figures/**
+!reports/v3/
+!reports/v3/**
 
 # Model and embedding artifacts
 *.npz

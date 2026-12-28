@@ -1,0 +1,8 @@
+Algorithm,K,Silhouette,Smallest_Cluster,Largest_Cluster,Number_of_Clusters
+Agglomerative,2,0.17755576224535632,2,1498,2
+Agglomerative,3,0.17755576224535632,1,1497,3
+Agglomerative,4,0.14918052245926686,1,1495,4
+Agglomerative,5,0.141250680948968,1,1478,5
+Agglomerative,6,0.11649931034063837,1,1459,6
+Agglomerative,7,0.10685477051359998,1,1459,7
+Agglomerative,8,0.15266602948389518,1,1156,8

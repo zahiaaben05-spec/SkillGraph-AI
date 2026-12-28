@@ -1,0 +1,16 @@
+position_level,count
+Jeune Diplômé | Confirmé / Expérimenté,33
+Manager / Responsable Département | Confirmé / Expérimenté,36
+Débutant / Junior | Confirmé / Expérimenté | Jeune Diplômé,40
+Jeune Diplômé | Débutant / Junior,43
+Confirmé / Expérimenté | Responsable d'Équipe,54
+Cadre Dirigeant,63
+Débutant / Junior | Jeune Diplômé,65
+Responsable d'Équipe | Confirmé / Expérimenté,76
+Confirmé / Expérimenté | Débutant / Junior,81
+Jeune Diplômé,106
+Manager / Responsable Département,209
+Responsable d'Équipe,228
+Débutant / Junior | Confirmé / Expérimenté,278
+Débutant / Junior,582
+Confirmé / Expérimenté,2250

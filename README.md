@@ -573,8 +573,7 @@ Several limitations should be considered when interpreting the project's results
 
 The complete technical and methodological report of SkillGraph AI V3 is available below:
 
-📘 [Download the Full Project Report (PDF)](rapport/SkillGraph_AI_Rapport.pdf)
-
+📘 [Download the Full Project Report (PDF)](rapport/Rapport_Final_SkillGraph_AI_V3.pdf)
 ---
 ## 🔮 Future Improvements
 

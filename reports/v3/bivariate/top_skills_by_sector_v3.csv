@@ -1,0 +1,386 @@
+sector,skill,job_count
+"BTP, Construction, Immobilier",Communication,175
+"BTP, Construction, Immobilier",French,93
+"BTP, Construction, Immobilier",Leadership,67
+"BTP, Construction, Immobilier",Excel,66
+"BTP, Construction, Immobilier",Microsoft Office,63
+"BTP, Construction, Immobilier",Negotiation,58
+"BTP, Construction, Immobilier",Maintenance,54
+"BTP, Construction, Immobilier",Accounting,43
+"BTP, Construction, Immobilier",Project Management,41
+"BTP, Construction, Immobilier",Arabic,39
+"BTP, Construction, Immobilier",Sales,37
+"BTP, Construction, Immobilier",Logistics,35
+"BTP, Construction, Immobilier",Word,35
+"BTP, Construction, Immobilier",English,33
+"BTP, Construction, Immobilier",Customer Service,30
+"BTP, Construction, Immobilier",HSE,26
+"BTP, Construction, Immobilier",Recruitment,22
+"BTP, Construction, Immobilier",Auditing,15
+"BTP, Construction, Immobilier",PowerPoint,13
+"BTP, Construction, Immobilier",Inventory Management,11
+"BTP, Construction, Immobilier",Budget Management,10
+"BTP, Construction, Immobilier",Regulatory Compliance,10
+"BTP, Construction, Immobilier",Digital Marketing,9
+"BTP, Construction, Immobilier",Human Resources Management,9
+"BTP, Construction, Immobilier",Community Management,6
+"BTP, Construction, Immobilier",Social Media Management,6
+"BTP, Construction, Immobilier",Content Creation,5
+"BTP, Construction, Immobilier",Financial Analysis,5
+"BTP, Construction, Immobilier",Financial Reporting,5
+"BTP, Construction, Immobilier",Photoshop,5
+"BTP, Construction, Immobilier",Tableau,5
+"BTP, Construction, Immobilier",Team Management,5
+"BTP, Construction, Immobilier",Canva,4
+"BTP, Construction, Immobilier",Statistics,4
+"BTP, Construction, Immobilier",Data Analysis,3
+"BTP, Construction, Immobilier",SQL,3
+"BTP, Construction, Immobilier",CapCut,2
+"BTP, Construction, Immobilier",Google Ads,2
+"BTP, Construction, Immobilier",Illustrator,2
+"BTP, Construction, Immobilier",Meta Ads,2
+"BTP, Construction, Immobilier",Power BI,2
+"BTP, Construction, Immobilier",Quality Management,2
+"BTP, Construction, Immobilier",SEO,2
+"BTP, Construction, Immobilier",Video Editing,2
+"BTP, Construction, Immobilier",Artificial Intelligence,1
+"BTP, Construction, Immobilier",CSS,1
+"BTP, Construction, Immobilier",Cybersecurity,1
+"BTP, Construction, Immobilier",HTML,1
+"BTP, Construction, Immobilier",Java,1
+"BTP, Construction, Immobilier",JavaScript,1
+"BTP, Construction, Immobilier",Market Research,1
+"BTP, Construction, Immobilier",Production Management,1
+"BTP, Construction, Immobilier",Python,1
+"Banque, Assurance, Finance",Communication,141
+"Banque, Assurance, Finance",French,104
+"Banque, Assurance, Finance",Arabic,74
+"Banque, Assurance, Finance",Excel,61
+"Banque, Assurance, Finance",Microsoft Office,61
+"Banque, Assurance, Finance",English,53
+"Banque, Assurance, Finance",Negotiation,50
+"Banque, Assurance, Finance",Accounting,47
+"Banque, Assurance, Finance",Word,46
+"Banque, Assurance, Finance",Sales,39
+"Banque, Assurance, Finance",Statistics,32
+"Banque, Assurance, Finance",Auditing,31
+"Banque, Assurance, Finance",Customer Service,31
+"Banque, Assurance, Finance",Maintenance,25
+"Banque, Assurance, Finance",Recruitment,22
+"Banque, Assurance, Finance",Leadership,20
+"Banque, Assurance, Finance",Financial Analysis,17
+"Banque, Assurance, Finance",PowerPoint,12
+"Banque, Assurance, Finance",SQL,12
+"Banque, Assurance, Finance",Regulatory Compliance,10
+"Banque, Assurance, Finance",Logistics,9
+"Banque, Assurance, Finance",Project Management,8
+"Banque, Assurance, Finance",Python,8
+"Banque, Assurance, Finance",Data Analysis,7
+"Banque, Assurance, Finance",Java,6
+"Banque, Assurance, Finance",HSE,4
+"Banque, Assurance, Finance",Power BI,4
+"Banque, Assurance, Finance",Cybersecurity,3
+"Banque, Assurance, Finance",JavaScript,3
+"Banque, Assurance, Finance",Market Research,3
+"Banque, Assurance, Finance",PHP,3
+"Banque, Assurance, Finance",Tableau,3
+"Banque, Assurance, Finance",Team Management,3
+"Banque, Assurance, Finance",Budget Management,2
+"Banque, Assurance, Finance",HTML,2
+"Banque, Assurance, Finance",Artificial Intelligence,1
+"Banque, Assurance, Finance",CSS,1
+"Banque, Assurance, Finance",Canva,1
+"Banque, Assurance, Finance",Digital Marketing,1
+"Banque, Assurance, Finance",Financial Reporting,1
+"Banque, Assurance, Finance",Illustrator,1
+"Banque, Assurance, Finance",Machine Learning,1
+"Banque, Assurance, Finance",Networking,1
+"Banque, Assurance, Finance",Photoshop,1
+"Banque, Assurance, Finance",SPSS,1
+"Distribution, Commerce",Communication,226
+"Distribution, Commerce",Sales,132
+"Distribution, Commerce",Excel,112
+"Distribution, Commerce",French,105
+"Distribution, Commerce",Logistics,100
+"Distribution, Commerce",Negotiation,100
+"Distribution, Commerce",Customer Service,75
+"Distribution, Commerce",English,72
+"Distribution, Commerce",Microsoft Office,69
+"Distribution, Commerce",Accounting,67
+"Distribution, Commerce",Leadership,63
+"Distribution, Commerce",Maintenance,56
+"Distribution, Commerce",Word,43
+"Distribution, Commerce",Arabic,42
+"Distribution, Commerce",Inventory Management,40
+"Distribution, Commerce",Recruitment,27
+"Distribution, Commerce",Auditing,18
+"Distribution, Commerce",PowerPoint,18
+"Distribution, Commerce",Regulatory Compliance,15
+"Distribution, Commerce",HSE,12
+"Distribution, Commerce",Social Media Management,12
+"Distribution, Commerce",Digital Marketing,10
+"Distribution, Commerce",Human Resources Management,10
+"Distribution, Commerce",Project Management,9
+"Distribution, Commerce",Canva,8
+"Distribution, Commerce",Budget Management,6
+"Distribution, Commerce",Data Analysis,6
+"Distribution, Commerce",Power BI,6
+"Distribution, Commerce",Tableau,6
+"Distribution, Commerce",Financial Analysis,5
+"Distribution, Commerce",Photoshop,5
+"Distribution, Commerce",Quality Management,4
+"Distribution, Commerce",SEO,4
+"Distribution, Commerce",SQL,4
+"Distribution, Commerce",Statistics,4
+"Distribution, Commerce",Team Management,4
+"Distribution, Commerce",Video Editing,4
+"Distribution, Commerce",CapCut,3
+"Distribution, Commerce",Community Management,3
+"Distribution, Commerce",Content Creation,3
+"Distribution, Commerce",Production Management,3
+"Distribution, Commerce",Supply Chain Management,3
+"Distribution, Commerce",Artificial Intelligence,2
+"Distribution, Commerce",Cybersecurity,2
+"Distribution, Commerce",Financial Reporting,2
+"Distribution, Commerce",HACCP,2
+"Distribution, Commerce",Illustrator,2
+"Distribution, Commerce",Market Research,2
+"Distribution, Commerce",Meta Ads,2
+"Distribution, Commerce",Python,2
+"Distribution, Commerce",SPSS,1
+"Energie, Mines, Matière Première",English,48
+"Energie, Mines, Matière Première",Communication,35
+"Energie, Mines, Matière Première",French,35
+"Energie, Mines, Matière Première",HSE,32
+"Energie, Mines, Matière Première",Excel,26
+"Energie, Mines, Matière Première",Arabic,24
+"Energie, Mines, Matière Première",Maintenance,19
+"Energie, Mines, Matière Première",Auditing,17
+"Energie, Mines, Matière Première",Microsoft Office,17
+"Energie, Mines, Matière Première",Accounting,13
+"Energie, Mines, Matière Première",Word,12
+"Energie, Mines, Matière Première",Logistics,11
+"Energie, Mines, Matière Première",Negotiation,11
+"Energie, Mines, Matière Première",Leadership,8
+"Energie, Mines, Matière Première",Project Management,8
+"Energie, Mines, Matière Première",PowerPoint,7
+"Energie, Mines, Matière Première",Recruitment,5
+"Energie, Mines, Matière Première",Customer Service,4
+"Energie, Mines, Matière Première",Power BI,4
+"Energie, Mines, Matière Première",Regulatory Compliance,4
+"Energie, Mines, Matière Première",Sales,3
+"Energie, Mines, Matière Première",Human Resources Management,2
+"Energie, Mines, Matière Première",Inventory Management,2
+"Energie, Mines, Matière Première",Quality Management,2
+"Energie, Mines, Matière Première",SQL,2
+"Energie, Mines, Matière Première",Statistics,2
+"Energie, Mines, Matière Première",Team Management,2
+"Energie, Mines, Matière Première",Budget Management,1
+"Energie, Mines, Matière Première",Cybersecurity,1
+"Energie, Mines, Matière Première",Financial Analysis,1
+"Energie, Mines, Matière Première",Financial Reporting,1
+"Energie, Mines, Matière Première",JavaScript,1
+"Energie, Mines, Matière Première",Networking,1
+"Energie, Mines, Matière Première",Production Management,1
+"Energie, Mines, Matière Première",Python,1
+"Fonction Publique, Administration",French,8
+"Fonction Publique, Administration",Recruitment,8
+"Fonction Publique, Administration",Arabic,7
+"Fonction Publique, Administration",Communication,5
+"Fonction Publique, Administration",English,5
+"Fonction Publique, Administration",Accounting,3
+"Fonction Publique, Administration",Microsoft Office,3
+"Fonction Publique, Administration",Auditing,2
+"Fonction Publique, Administration",Excel,2
+"Fonction Publique, Administration",Word,2
+"Fonction Publique, Administration",Customer Service,1
+"Fonction Publique, Administration",Cybersecurity,1
+"Fonction Publique, Administration",Human Resources Management,1
+"Fonction Publique, Administration",PowerPoint,1
+Industries,Communication,657
+Industries,Excel,306
+Industries,Maintenance,300
+Industries,Sales,273
+Industries,French,258
+Industries,Negotiation,249
+Industries,Leadership,211
+Industries,Logistics,210
+Industries,Microsoft Office,193
+Industries,English,182
+Industries,Accounting,171
+Industries,HSE,132
+Industries,Inventory Management,121
+Industries,Customer Service,118
+Industries,Arabic,114
+Industries,Word,97
+Industries,Recruitment,90
+Industries,Auditing,64
+Industries,PowerPoint,56
+Industries,Team Management,40
+Industries,Project Management,39
+Industries,Regulatory Compliance,39
+Industries,Statistics,38
+Industries,Data Analysis,33
+Industries,Quality Management,31
+Industries,HACCP,30
+Industries,Power BI,22
+Industries,Human Resources Management,21
+Industries,Photoshop,21
+Industries,Tableau,20
+Industries,Financial Analysis,19
+Industries,Production Management,19
+Industries,Illustrator,17
+Industries,Digital Marketing,15
+Industries,Market Research,15
+Industries,Budget Management,13
+Industries,SQL,12
+Industries,Canva,11
+Industries,Python,11
+Industries,Supply Chain Management,8
+Industries,Community Management,7
+Industries,Cybersecurity,7
+Industries,Social Media Management,7
+Industries,Content Creation,6
+Industries,Financial Reporting,5
+Industries,JavaScript,5
+Industries,Meta Ads,5
+Industries,Video Editing,5
+Industries,CapCut,4
+Industries,Java,4
+Industries,PHP,4
+Industries,Artificial Intelligence,3
+Industries,Food Safety,3
+Industries,Google Ads,3
+Industries,SEO,3
+Industries,CSS,2
+Industries,HTML,2
+Industries,Networking,2
+Industries,SEM,2
+Industries,WordPress,1
+Informatique,Communication,8
+Informatique,Cybersecurity,6
+Informatique,English,5
+Informatique,French,3
+Informatique,Leadership,3
+Informatique,Python,3
+Informatique,Recruitment,3
+Informatique,Accounting,1
+Informatique,Arabic,1
+Informatique,Auditing,1
+Informatique,Java,1
+Informatique,Project Management,1
+"Informatique, Télécom, Internet",Communication,201
+"Informatique, Télécom, Internet",French,122
+"Informatique, Télécom, Internet",Sales,112
+"Informatique, Télécom, Internet",English,85
+"Informatique, Télécom, Internet",Negotiation,71
+"Informatique, Télécom, Internet",Arabic,66
+"Informatique, Télécom, Internet",Excel,63
+"Informatique, Télécom, Internet",Customer Service,60
+"Informatique, Télécom, Internet",Maintenance,60
+"Informatique, Télécom, Internet",Microsoft Office,50
+"Informatique, Télécom, Internet",Leadership,45
+"Informatique, Télécom, Internet",Recruitment,36
+"Informatique, Télécom, Internet",Accounting,33
+"Informatique, Télécom, Internet",Logistics,33
+"Informatique, Télécom, Internet",Word,26
+"Informatique, Télécom, Internet",Project Management,17
+"Informatique, Télécom, Internet",Digital Marketing,16
+"Informatique, Télécom, Internet",Auditing,14
+"Informatique, Télécom, Internet",Artificial Intelligence,13
+"Informatique, Télécom, Internet",Data Analysis,13
+"Informatique, Télécom, Internet",PowerPoint,13
+"Informatique, Télécom, Internet",Inventory Management,12
+"Informatique, Télécom, Internet",HSE,11
+"Informatique, Télécom, Internet",Cybersecurity,10
+"Informatique, Télécom, Internet",Python,9
+"Informatique, Télécom, Internet",SQL,9
+"Informatique, Télécom, Internet",Market Research,8
+"Informatique, Télécom, Internet",Team Management,8
+"Informatique, Télécom, Internet",Illustrator,7
+"Informatique, Télécom, Internet",Networking,7
+"Informatique, Télécom, Internet",Photoshop,7
+"Informatique, Télécom, Internet",Statistics,6
+"Informatique, Télécom, Internet",Canva,5
+"Informatique, Télécom, Internet",JavaScript,5
+"Informatique, Télécom, Internet",Quality Management,5
+"Informatique, Télécom, Internet",Regulatory Compliance,5
+"Informatique, Télécom, Internet",SEO,5
+"Informatique, Télécom, Internet",Tableau,5
+"Informatique, Télécom, Internet",Budget Management,4
+"Informatique, Télécom, Internet",CapCut,4
+"Informatique, Télécom, Internet",Community Management,4
+"Informatique, Télécom, Internet",Power BI,4
+"Informatique, Télécom, Internet",Video Editing,4
+"Informatique, Télécom, Internet",CSS,3
+"Informatique, Télécom, Internet",Google Ads,3
+"Informatique, Télécom, Internet",HACCP,3
+"Informatique, Télécom, Internet",Human Resources Management,3
+"Informatique, Télécom, Internet",Java,3
+"Informatique, Télécom, Internet",Meta Ads,3
+"Informatique, Télécom, Internet",Production Management,3
+"Informatique, Télécom, Internet",Social Media Management,3
+"Informatique, Télécom, Internet",Content Creation,2
+"Informatique, Télécom, Internet",Financial Analysis,2
+"Informatique, Télécom, Internet",HTML,1
+"Informatique, Télécom, Internet",Machine Learning,1
+"Informatique, Télécom, Internet",PHP,1
+"Informatique, Télécom, Internet",SPSS,1
+Services,Communication,482
+Services,French,291
+Services,Excel,187
+Services,English,186
+Services,Maintenance,173
+Services,Sales,159
+Services,Negotiation,147
+Services,Microsoft Office,145
+Services,Customer Service,144
+Services,Arabic,120
+Services,Logistics,117
+Services,Leadership,107
+Services,Accounting,101
+Services,Word,78
+Services,Recruitment,66
+Services,Inventory Management,61
+Services,HSE,43
+Services,PowerPoint,36
+Services,Auditing,34
+Services,Regulatory Compliance,23
+Services,HACCP,22
+Services,Project Management,22
+Services,Team Management,22
+Services,Digital Marketing,19
+Services,Human Resources Management,18
+Services,Budget Management,14
+Services,Illustrator,14
+Services,Photoshop,14
+Services,Statistics,13
+Services,Tableau,13
+Services,Quality Management,12
+Services,Networking,11
+Services,Social Media Management,10
+Services,Video Editing,9
+Services,Community Management,8
+Services,Cybersecurity,8
+Services,Financial Analysis,8
+Services,Artificial Intelligence,7
+Services,Canva,7
+Services,CapCut,7
+Services,Production Management,7
+Services,Python,7
+Services,Market Research,6
+Services,SQL,6
+Services,Content Creation,5
+Services,Data Analysis,5
+Services,Meta Ads,5
+Services,CSS,4
+Services,HTML,4
+Services,Java,4
+Services,SEO,4
+Services,Financial Reporting,3
+Services,JavaScript,3
+Services,PHP,3
+Services,Power BI,3
+Services,Supply Chain Management,3
+Services,Google Ads,2
+Services,Food Safety,1

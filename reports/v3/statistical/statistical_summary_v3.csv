@@ -1,0 +1,3 @@
+Analysis,Test,Statistic,P_Value
+Sector vs Number of Skills,Kruskal-Wallis,27.041136081648613,0.0006955155552248444
+Contract Type vs Number of Skills,Kruskal-Wallis,69.50305844672803,2.8899960121847174e-14

@@ -1,0 +1,2 @@
+Variable,Chi_Square,Degrees_of_Freedom,P_Value,Cramers_V,Minimum_Expected,Percent_Expected_Below_5,Assumptions_Acceptable
+contract_type,63.659971990358635,10,7.307960656451567e-10,0.08290879631258309,6.411267605633803,0.0,True

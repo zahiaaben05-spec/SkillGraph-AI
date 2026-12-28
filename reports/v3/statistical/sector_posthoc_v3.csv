@@ -1,0 +1,37 @@
+Group_1,Group_2,N_1,N_2,Median_1,Median_2,U_Statistic,P_Value,P_Adjusted_Holm,Significant_0.05
+"BTP, Construction, Immobilier","Banque, Assurance, Finance",417,311,2.0,3.0,54925.0,0.00035325862309796603,0.012364051808428811,True
+"BTP, Construction, Immobilier","Distribution, Commerce",417,505,2.0,3.0,93767.5,0.0038027333720024965,0.12549020127608237,False
+"BTP, Construction, Immobilier","Energie, Mines, Matière Première",417,131,2.0,2.0,27366.5,0.9731781440912484,1.0,False
+"BTP, Construction, Immobilier","Fonction Publique, Administration",417,17,2.0,3.0,3046.0,0.31994806660736985,1.0,False
+"BTP, Construction, Immobilier",Industries,417,1546,2.0,2.0,301705.0,0.04206401961403167,1.0,False
+"BTP, Construction, Immobilier",Informatique,417,13,2.0,3.0,2383.0,0.4531095818087013,1.0,False
+"BTP, Construction, Immobilier","Informatique, Télécom, Internet",417,454,2.0,3.0,86932.0,0.035141251646641426,1.0,False
+"BTP, Construction, Immobilier",Services,417,1149,2.0,2.0,235530.0,0.6055034416541296,1.0,False
+"Banque, Assurance, Finance","Distribution, Commerce",311,505,3.0,3.0,81828.5,0.30786605729449923,1.0,False
+"Banque, Assurance, Finance","Energie, Mines, Matière Première",311,131,3.0,2.0,23422.5,0.011948774564815539,0.3704120115092817,False
+"Banque, Assurance, Finance","Fonction Publique, Administration",311,17,3.0,3.0,2799.0,0.6803144572049602,1.0,False
+"Banque, Assurance, Finance",Industries,311,1546,3.0,2.0,263470.5,0.006845405398780931,0.21905297276098978,False
+"Banque, Assurance, Finance",Informatique,311,13,3.0,3.0,2168.0,0.6552160571698334,1.0,False
+"Banque, Assurance, Finance","Informatique, Télécom, Internet",311,454,3.0,3.0,75760.0,0.08199436954896162,1.0,False
+"Banque, Assurance, Finance",Services,311,1149,3.0,2.0,203659.5,0.00012698764530329207,0.004571555230918514,True
+"Distribution, Commerce","Energie, Mines, Matière Première",505,131,3.0,2.0,36624.5,0.055913379495219136,1.0,False
+"Distribution, Commerce","Fonction Publique, Administration",505,17,3.0,3.0,4245.0,0.9381300460756722,1.0,False
+"Distribution, Commerce",Industries,505,1546,3.0,2.0,409463.5,0.09456333077440367,1.0,False
+"Distribution, Commerce",Informatique,505,13,3.0,3.0,3314.5,0.9523833034643776,1.0,False
+"Distribution, Commerce","Informatique, Télécom, Internet",505,454,3.0,3.0,117969.5,0.4313839194974096,1.0,False
+"Distribution, Commerce",Services,505,1149,3.0,2.0,317512.5,0.001956478134486961,0.06652025657255667,False
+"Energie, Mines, Matière Première","Fonction Publique, Administration",131,17,2.0,3.0,928.0,0.2590201518039732,1.0,False
+"Energie, Mines, Matière Première",Industries,131,1546,2.0,2.0,94316.0,0.18644474358163932,1.0,False
+"Energie, Mines, Matière Première",Informatique,131,13,2.0,3.0,731.0,0.3959078663747987,1.0,False
+"Energie, Mines, Matière Première","Informatique, Télécom, Internet",131,454,2.0,3.0,27253.0,0.14055996166171783,1.0,False
+"Energie, Mines, Matière Première",Services,131,1149,2.0,2.0,73698.5,0.6934683047044079,1.0,False
+"Fonction Publique, Administration",Industries,17,1546,3.0,2.0,14112.0,0.5955766219578948,1.0,False
+"Fonction Publique, Administration",Informatique,17,13,3.0,3.0,113.0,0.9317841614360421,1.0,False
+"Fonction Publique, Administration","Informatique, Télécom, Internet",17,454,3.0,3.0,4026.0,0.7597535878432824,1.0,False
+"Fonction Publique, Administration",Services,17,1149,3.0,2.0,11005.0,0.3631313873222295,1.0,False
+Industries,Informatique,1546,13,2.0,3.0,9520.5,0.7409178881009008,1.0,False
+Industries,"Informatique, Télécom, Internet",1546,454,2.0,3.0,343943.5,0.5127857509661706,1.0,False
+Industries,Services,1546,1149,2.0,2.0,930758.5,0.030969171341390093,0.9290751402417028,False
+Informatique,"Informatique, Télécom, Internet",13,454,3.0,3.0,3018.5,0.8876170262961938,1.0,False
+Informatique,Services,13,1149,3.0,2.0,8258.0,0.5067389104618081,1.0,False
+"Informatique, Télécom, Internet",Services,454,1149,3.0,2.0,278049.0,0.03685418756751603,1.0,False

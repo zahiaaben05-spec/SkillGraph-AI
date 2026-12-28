@@ -1,0 +1,117 @@
+Category,Frequency,Percentage
+Confirmé / Expérimenté,2250,49.53
+Débutant / Junior,582,12.81
+Débutant / Junior | Confirmé / Expérimenté,278,6.12
+Responsable d'Équipe,228,5.02
+Manager / Responsable Département,209,4.6
+Jeune Diplômé,106,2.33
+Confirmé / Expérimenté | Débutant / Junior,81,1.78
+Responsable d'Équipe | Confirmé / Expérimenté,76,1.67
+Débutant / Junior | Jeune Diplômé,65,1.43
+Cadre Dirigeant,63,1.39
+Confirmé / Expérimenté | Responsable d'Équipe,54,1.19
+Jeune Diplômé | Débutant / Junior,43,0.95
+Débutant / Junior | Confirmé / Expérimenté | Jeune Diplômé,40,0.88
+Manager / Responsable Département | Confirmé / Expérimenté,36,0.79
+Jeune Diplômé | Confirmé / Expérimenté,33,0.73
+Confirmé / Expérimenté | Jeune Diplômé,33,0.73
+Confirmé / Expérimenté | Manager / Responsable Département,33,0.73
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté,27,0.59
+Responsable d'Équipe | Manager / Responsable Département,27,0.59
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté,16,0.35
+Cadre Dirigeant | Manager / Responsable Département,14,0.31
+Manager / Responsable Département | Responsable d'Équipe,14,0.31
+Débutant / Junior | Responsable d'Équipe,12,0.26
+Manager / Responsable Département | Confirmé / Expérimenté | Responsable d'Équipe,11,0.24
+Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe,11,0.24
+Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé,9,0.2
+Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département,9,0.2
+Manager / Responsable Département | Cadre Dirigeant,9,0.2
+Jeune Diplômé | Confirmé / Expérimenté | Débutant / Junior,8,0.18
+Confirmé / Expérimenté | Cadre Dirigeant,7,0.15
+Confirmé / Expérimenté | Responsable d'Équipe | Manager / Responsable Département,7,0.15
+Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté,7,0.15
+Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté,6,0.13
+Confirmé / Expérimenté | Débutant / Junior | Jeune Diplômé,5,0.11
+Jeune Diplômé | Débutant / Junior | Confirmé / Expérimenté,5,0.11
+Confirmé / Expérimenté | Jeune Diplômé | Débutant / Junior,5,0.11
+Stagiaire / Etudiant,5,0.11
+Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département,5,0.11
+Cadre Dirigeant | Responsable d'Équipe,4,0.09
+Débutant / Junior | Responsable d'Équipe | Confirmé / Expérimenté,4,0.09
+Cadre Dirigeant | Confirmé / Expérimenté,4,0.09
+Responsable d'Équipe | Cadre Dirigeant,4,0.09
+Responsable d'Équipe | Confirmé / Expérimenté | Cadre Dirigeant,3,0.07
+Cadre Dirigeant | Responsable d'Équipe | Manager / Responsable Département,3,0.07
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département | Stagiaire / Etudiant | Cadre Dirigeant | Responsable d'Équipe | Débutant / Junior,3,0.07
+Manager / Responsable Département | Responsable d'Équipe | Confirmé / Expérimenté,3,0.07
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant,3,0.07
+Débutant / Junior | Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé,3,0.07
+Manager / Responsable Département | Responsable d'Équipe | Cadre Dirigeant,2,0.04
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04
+Débutant / Junior | Responsable d'Équipe | Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé,2,0.04
+Manager / Responsable Département | Responsable d'Équipe | Confirmé / Expérimenté | Jeune Diplômé,2,0.04
+Débutant / Junior | Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04
+Responsable d'Équipe | Débutant / Junior | Confirmé / Expérimenté,2,0.04
+Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,2,0.04
+Confirmé / Expérimenté | Responsable d'Équipe | Cadre Dirigeant,2,0.04
+Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté | Responsable d'Équipe,2,0.04
+Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant,2,0.04
+Jeune Diplômé | Stagiaire / Etudiant,2,0.04
+Débutant / Junior | Manager / Responsable Département | Jeune Diplômé,1,0.02
+Cadre Dirigeant | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02
+Responsable d'Équipe | Débutant / Junior | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02
+Confirmé / Expérimenté | Jeune Diplômé | Manager / Responsable Département,1,0.02
+Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe | Cadre Dirigeant,1,0.02
+Confirmé / Expérimenté | Cadre Dirigeant | Responsable d'Équipe,1,0.02
+Débutant / Junior | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02
+Jeune Diplômé | Débutant / Junior | Cadre Dirigeant,1,0.02
+Cadre Dirigeant | Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département,1,0.02
+Stagiaire / Etudiant | Jeune Diplômé | Débutant / Junior,1,0.02
+Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé | Confirmé / Expérimenté,1,0.02
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département,1,0.02
+Jeune Diplômé | Stagiaire / Etudiant | Débutant / Junior | Confirmé / Expérimenté,1,0.02
+Responsable d'Équipe | Manager / Responsable Département | Débutant / Junior | Jeune Diplômé,1,0.02
+Responsable d'Équipe | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02
+Manager / Responsable Département | Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé,1,0.02
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe,1,0.02
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02
+Débutant / Junior | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02
+Confirmé / Expérimenté | Responsable d'Équipe | Jeune Diplômé,1,0.02
+Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,1,0.02
+Jeune Diplômé | Débutant / Junior | Responsable d'Équipe,1,0.02
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,1,0.02
+Débutant / Junior | Jeune Diplômé | Stagiaire / Etudiant,1,0.02
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe | Débutant / Junior,1,0.02
+Stagiaire / Etudiant | Confirmé / Expérimenté | Débutant / Junior | Jeune Diplômé,1,0.02
+Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,1,0.02
+Stagiaire / Etudiant | Jeune Diplômé,1,0.02
+Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02
+Jeune Diplômé | Responsable d'Équipe | Débutant / Junior,1,0.02
+Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant,1,0.02
+Confirmé / Expérimenté | Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant,1,0.02
+Débutant / Junior | Stagiaire / Etudiant,1,0.02
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté | Stagiaire / Etudiant,1,0.02
+Débutant / Junior | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02
+Débutant / Junior | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02
+Débutant / Junior | Manager / Responsable Département | Responsable d'Équipe,1,0.02
+Manager / Responsable Département | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02
+Confirmé / Expérimenté | Jeune Diplômé | Cadre Dirigeant | Responsable d'Équipe,1,0.02
+Confirmé / Expérimenté | Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant,1,0.02
+Débutant / Junior | Cadre Dirigeant | Responsable d'Équipe,1,0.02
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant,1,0.02
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,1,0.02
+Confirmé / Expérimenté | Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Jeune Diplômé | Débutant / Junior,1,0.02
+Confirmé / Expérimenté | Débutant / Junior | Responsable d'Équipe,1,0.02
+Débutant / Junior | Manager / Responsable Département | Stagiaire / Etudiant | Jeune Diplômé,1,0.02
+Cadre Dirigeant | Stagiaire / Etudiant,1,0.02
+Cadre Dirigeant | Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02
+Jeune Diplômé | Débutant / Junior | Stagiaire / Etudiant,1,0.02
+Manager / Responsable Département | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02
+Cadre Dirigeant | Débutant / Junior | Responsable d'Équipe,1,0.02
+Confirmé / Expérimenté | Débutant / Junior | Stagiaire / Etudiant,1,0.02
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02
+Débutant / Junior | Cadre Dirigeant | Manager / Responsable Département,1,0.02
+Confirmé / Expérimenté | Débutant / Junior | Manager / Responsable Département,1,0.02

@@ -1,0 +1,1177 @@
+Category,Frequency,Percentage,Variable
+Industries,1546,34.03,sector
+Services,1149,25.29,sector
+"Distribution, Commerce",505,11.12,sector
+"Informatique, Télécom, Internet",454,9.99,sector
+"BTP, Construction, Immobilier",417,9.18,sector
+"Banque, Assurance, Finance",311,6.85,sector
+"Energie, Mines, Matière Première",131,2.88,sector
+"Fonction Publique, Administration",17,0.37,sector
+Informatique,13,0.29,sector
+"Alger, Alger, DZ",1258,27.69,location
+"Oran, Oran, DZ",228,5.02,location
+"Bab Ezzouar, Alger, DZ",175,3.85,location
+"Ouled Fayet, Alger, DZ",136,2.99,location
+"Cheraga, Alger, DZ",110,2.42,location
+"Rouiba, Alger, DZ",101,2.22,location
+"Oued Smar, Alger, DZ",93,2.05,location
+"Blida, Blida, DZ",71,1.56,location
+"Daïra Dar El Beïda, Alger, DZ",69,1.52,location
+"Birkhadem, Alger, DZ",61,1.34,location
+"Sétif, Sétif, DZ",57,1.25,location
+"Dély Brahim, Alger, DZ",54,1.19,location
+"Baba Hassen, Alger, DZ",51,1.12,location
+"Saoula, Alger, DZ",43,0.95,location
+"Kouba, Alger, DZ",42,0.92,location
+"Béjaïa, Béjaïa, DZ",40,0.88,location
+"Birtouta, Alger, DZ",39,0.86,location
+"Eucalyptus, Alger, DZ",38,0.84,location
+"Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",37,0.81,location
+"Constantine, Constantine, DZ",37,0.81,location
+"Hydra, Alger, DZ",35,0.77,location
+"Daïra Cheraga, Alger, DZ",34,0.75,location
+"Staoueli, Alger, DZ",32,0.7,location
+"Bordj El Kiffan, Alger, DZ",32,0.7,location
+"Aïn Benian, Alger, DZ",32,0.7,location
+"Annaba, Annaba, DZ",30,0.66,location
+"Daïra Birtouta, Alger, DZ",29,0.64,location
+"Algérie, DZ",28,0.62,location
+"El Biar, Alger, DZ",26,0.57,location
+"Dar El Beïda, Alger, DZ",25,0.55,location
+"Tizi Ouzou, Tizi Ouzou, DZ",24,0.53,location
+"Adrar, Adrar, DZ",24,0.53,location
+"Skikda, Skikda, DZ",23,0.51,location
+"Ouled Moussa, Boumerdès, DZ",21,0.46,location
+"Boumerdès, Boumerdès, DZ",21,0.46,location
+"Daïra Rouiba, Alger, DZ",21,0.46,location
+"Sidi Bel Abbès, Sidi Bel Abbès, DZ",20,0.44,location
+"Baraki, Alger, DZ",20,0.44,location
+"Rahmania, Alger, DZ",20,0.44,location
+"Tessala El Merdja, Alger, DZ",19,0.42,location
+"Zeralda, Alger, DZ",19,0.42,location
+"Constantine, Constantine, DZ | Daïra Constantine, Constantine, DZ | Constantine, Constantine, DZ",18,0.4,location
+"Tlemcen, Tlemcen, DZ",18,0.4,location
+"Mostaganem, Mostaganem, DZ",18,0.4,location
+"Bouira, Bouira, DZ",17,0.37,location
+"Ghardaïa, Ghardaïa, DZ",15,0.33,location
+"El Mouradia, Alger, DZ",15,0.33,location
+"Chlef, Chlef, DZ",15,0.33,location
+"Daïra Draria, Alger, DZ",15,0.33,location
+"Ben Aknoun, Alger, DZ",14,0.31,location
+"Khemis El Khechna, Boumerdès, DZ",14,0.31,location
+"Beni Mered, Blida, DZ",13,0.29,location
+"El Achour, Alger, DZ",13,0.29,location
+"Daïra Bir Mourad Rais, Alger, DZ",13,0.29,location
+"Djelfa, Djelfa, DZ",13,0.29,location
+"Beni Messous, Alger, DZ",12,0.26,location
+"Draria, Alger, DZ",12,0.26,location
+"Boudouaou, Boumerdès, DZ",12,0.26,location
+"Reghaïa, Alger, DZ",12,0.26,location
+"Batna, Batna, DZ",12,0.26,location
+"Daïra Khemis El Khechna, Boumerdès, DZ",11,0.24,location
+"Alger Centre, Alger, DZ",11,0.24,location
+"Larbaa, Blida, DZ",11,0.24,location
+"Daïra Es Senia, Oran, DZ",10,0.22,location
+"Gué de Constantine, Alger, DZ",10,0.22,location
+"Daïra Boudouaou, Boumerdès, DZ",10,0.22,location
+"Meftah, Blida, DZ",10,0.22,location
+"Oran, Oran, DZ | Oran, Oran, DZ | Daïra Oran, Oran, DZ",10,0.22,location
+"Biskra, Biskra, DZ",10,0.22,location
+"Daïra Meftah, Blida, DZ",10,0.22,location
+"Mohammadia, Alger, DZ",9,0.2,location
+"Hassi Messaoud, Ouargla, DZ",9,0.2,location
+"Béchar, Béchar, DZ",9,0.2,location
+"El Eulma, Sétif, DZ",8,0.18,location
+"Guerrouaou, Blida, DZ",8,0.18,location
+"Daïra Zéralda, Alger, DZ",8,0.18,location
+"Kolea, Tipaza, DZ",8,0.18,location
+"Guelma, Guelma, DZ",8,0.18,location
+"Bir Mourad Raïs, Alger, DZ",8,0.18,location
+"Daïra Dar El Beïda, Alger, DZ | Bab Ezzouar, Alger, DZ",7,0.15,location
+"Oued Rhiou, Relizane, DZ",7,0.15,location
+"Sidi Chami, Oran, DZ | Tafraoui, Oran, DZ",7,0.15,location
+"Alger, Alger, DZ | Algérie, DZ",7,0.15,location
+"Mâalma, Alger, DZ",7,0.15,location
+"Ouargla, Ouargla, DZ",7,0.15,location
+"Tafraoui, Oran, DZ",7,0.15,location
+"El Madania, Alger, DZ",7,0.15,location
+"Daïra Baraki, Alger, DZ",7,0.15,location
+"Sétif, Sétif, DZ | Daïra Sétif, Sétif, DZ | Sétif, Sétif, DZ",7,0.15,location
+"Laghouat, Laghouat, DZ | Tiaret, Tiaret, DZ",7,0.15,location
+"Akbou, Béjaïa, DZ",7,0.15,location
+"Bachdjarah, Alger, DZ",7,0.15,location
+"Alger, Alger, DZ | Hydra, Alger, DZ",7,0.15,location
+"El Harrach, Alger, DZ",7,0.15,location
+"Daïra Dar El Beïda, Alger, DZ | Oued Smar, Alger, DZ",7,0.15,location
+"Sétif, Sétif, DZ | Sétif, Sétif, DZ | Daïra Sétif, Sétif, DZ",7,0.15,location
+"Mascara, Mascara, DZ",7,0.15,location
+"Azazga, Tizi Ouzou, DZ",6,0.13,location
+"Tipaza, Tipaza, DZ",6,0.13,location
+"Daïra Berrahal, Annaba, DZ",6,0.13,location
+"Daïra El Harrach, Alger, DZ",6,0.13,location
+"Bouinan, Blida, DZ",6,0.13,location
+"Douera, Alger, DZ",6,0.13,location
+"Boufarik, Blida, DZ",6,0.13,location
+"Timimoune, Timimoune, DZ",5,0.11,location
+"Jijel, Jijel, DZ",5,0.11,location
+"Oued El Bardi, Bouira, DZ",5,0.11,location
+"Beni Tamou, Blida, DZ",5,0.11,location
+"Aïn Oussara, Djelfa, DZ",5,0.11,location
+"Larbatache, Boumerdès, DZ",5,0.11,location
+"Daïra Ain Madhi, Laghouat, DZ",5,0.11,location
+"Tiaret, Tiaret, DZ",5,0.11,location
+"Daïra Hussein Dey, Alger, DZ",5,0.11,location
+"Hammedi, Boumerdès, DZ",5,0.11,location
+"Herraoua, Alger, DZ",5,0.11,location
+"Daïra Marhoum, Sidi Bel Abbès, DZ",5,0.11,location
+"Si Mustapha, Boumerdès, DZ",4,0.09,location
+"Constantine, Constantine, DZ | Constantine, Constantine, DZ | Daïra Constantine, Constantine, DZ",4,0.09,location
+"Tidjelabine, Boumerdès, DZ",4,0.09,location
+"Oued Smar, Alger, DZ | Daïra Dar El Beïda, Alger, DZ",4,0.09,location
+"Daïra Boumerdès, Boumerdès, DZ",4,0.09,location
+"Ouargla, Ouargla, DZ | Hassi Messaoud, Ouargla, DZ",4,0.09,location
+"M'Sila, M'Sila, DZ",4,0.09,location
+"Oued Ghir, Béjaïa, DZ | Béjaïa, Béjaïa, DZ",4,0.09,location
+"Chbaita Mokhtar, El Tarf, DZ",4,0.09,location
+"Beni Mered, Blida, DZ | Soumaa, Blida, DZ",4,0.09,location
+"Dellys, Boumerdès, DZ",4,0.09,location
+"Alger, Alger, DZ | Alger Centre, Alger, DZ",4,0.09,location
+"Ourlal, Biskra, DZ",4,0.09,location
+"Daïra Boufarik, Blida, DZ",4,0.09,location
+"Daïra Azazga, Tizi Ouzou, DZ",4,0.09,location
+"Oued Smar, Alger, DZ | Alger, Alger, DZ",4,0.09,location
+"Sidi Chami, Oran, DZ",4,0.09,location
+"Annaba, Annaba, DZ | Mila, Mila, DZ",4,0.09,location
+"Ouled Haddadj, Boumerdès, DZ",4,0.09,location
+"Daïra El Eulma, Sétif, DZ",3,0.07,location
+"Soumaa, Blida, DZ",3,0.07,location
+"Aïn Smara, Constantine, DZ",3,0.07,location
+"Mouzaia, Blida, DZ",3,0.07,location
+"Ouled Chebel, Alger, DZ",3,0.07,location
+"Aïn Benian, Alger, DZ | Alger, Alger, DZ",3,0.07,location
+"Aïn Témouchent, Aïn Témouchent, DZ",3,0.07,location
+"Maghnia, Tlemcen, DZ",3,0.07,location
+"El Oued, El Oued, DZ",3,0.07,location
+"Daïra Hassi Messaoud, Ouargla, DZ | Hassi Messaoud, Ouargla, DZ",3,0.07,location
+"Daïra Bouzareah, Alger, DZ",3,0.07,location
+"Oran, Oran, DZ | Alger, Alger, DZ",3,0.07,location
+"Berriane, Ghardaïa, DZ",3,0.07,location
+"El Kantara, Biskra, DZ",3,0.07,location
+"Bologhine, Alger, DZ",3,0.07,location
+"Corso, Boumerdès, DZ",3,0.07,location
+"Béjaïa, Béjaïa, DZ | Béjaïa, Béjaïa, DZ",3,0.07,location
+"Daïra Larbâa, Blida, DZ",3,0.07,location
+"Daïra Oued Tlelat, Oran, DZ",3,0.07,location
+"Oran, Oran, DZ | Oran, Oran, DZ",3,0.07,location
+"Sidi Moussa, Alger, DZ",3,0.07,location
+"Hammedi, Boumerdès, DZ | Oued Smar, Alger, DZ",3,0.07,location
+"Bouzaréah, Alger, DZ",3,0.07,location
+"El Tarf, El Tarf, DZ",3,0.07,location
+"Boumerdès, Boumerdès, DZ | Daïra Boumerdès, Boumerdès, DZ | Boumerdès, Boumerdès, DZ",3,0.07,location
+"Daïra El Khroub, Constantine, DZ",3,0.07,location
+"Oran, Oran, DZ | Daïra Arzew, Oran, DZ | Daïra Bethioua, Oran, DZ",3,0.07,location
+"Es Senia, Oran, DZ",3,0.07,location
+"Hussein Dey, Alger, DZ",3,0.07,location
+"Alger, Alger, DZ | Aïn Benian, Alger, DZ",3,0.07,location
+"Alger, Alger, DZ | Daïra Dar El Beïda, Alger, DZ",2,0.04,location
+"Khemis El Khechna, Boumerdès, DZ | Oued Smar, Alger, DZ",2,0.04,location
+"Berrouaghia, Médéa, DZ",2,0.04,location
+"Sidi Rached, Tipaza, DZ",2,0.04,location
+"Aïn Yagout, Batna, DZ",2,0.04,location
+"Sétif, Sétif, DZ | Constantine, Constantine, DZ",2,0.04,location
+"Sétif, Sétif, DZ | Daïra Sétif, Sétif, DZ | Sétif, Sétif, DZ | Daïra Aïn El Kebira, Sétif, DZ | Aïn El Kebira, Sétif, DZ",2,0.04,location
+"El Biar, Alger, DZ | Alger, Alger, DZ",2,0.04,location
+"Souidania, Alger, DZ",2,0.04,location
+"Aïn Taya, Alger, DZ",2,0.04,location
+"In Guezzam, In Guezzam, DZ",2,0.04,location
+"Aïn Témouchent, Aïn Témouchent, DZ | Daïra Ain Temouchent, Aïn Témouchent, DZ | Ain Temouchent, Aïn Témouchent, DZ",2,0.04,location
+"Hammamet, Alger, DZ",2,0.04,location
+"El Asnam, Bouira, DZ",2,0.04,location
+"Alger, Alger, DZ | Blida, Blida, DZ",2,0.04,location
+"Alger, Alger, DZ | Rouiba, Alger, DZ",2,0.04,location
+"Rouiba, Alger, DZ | Cheraga, Alger, DZ",2,0.04,location
+"Oued Ghir, Béjaïa, DZ",2,0.04,location
+"Alger, Alger, DZ | Boumerdès, Boumerdès, DZ | Blida, Blida, DZ",2,0.04,location
+"Mansourah, Tlemcen, DZ",2,0.04,location
+"Saïda, Saïda, DZ | Saïda, Saïda, DZ | Daïra Saïda, Saïda, DZ",2,0.04,location
+"Khraïssia, Alger, DZ",2,0.04,location
+"Daïra Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",2,0.04,location
+"Mezloug, Sétif, DZ",2,0.04,location
+"Daïra Dar El Beïda, Alger, DZ | Dar El Beïda, Alger, DZ",2,0.04,location
+"Bouira, Bouira, DZ | Bouira, Bouira, DZ",2,0.04,location
+"Alger, Alger, DZ | Sétif, Sétif, DZ",2,0.04,location
+"Alger, Alger, DZ | Daïra Bir Mourad Rais, Alger, DZ",2,0.04,location
+"Daïra Maghnia, Tlemcen, DZ",2,0.04,location
+"Dély Brahim, Alger, DZ | Alger, Alger, DZ",2,0.04,location
+"El Kerma, Oran, DZ",2,0.04,location
+"Mila, Mila, DZ",2,0.04,location
+"El Bayadh, El Bayadh, DZ",2,0.04,location
+"Alger, Alger, DZ | Daïra Hassi Messaoud, Ouargla, DZ",2,0.04,location
+"Bouira, Bouira, DZ | Bouira, Bouira, DZ | Daïra Bouira, Bouira, DZ",2,0.04,location
+"Blida, Blida, DZ | Alger, Alger, DZ",2,0.04,location
+"Daïra Aïn Oulmane, Sétif, DZ",2,0.04,location
+"Daïra Hassi Messaoud, Ouargla, DZ",2,0.04,location
+"El Magharia, Alger, DZ",2,0.04,location
+"Souk Ahras, Souk Ahras, DZ | Daïra Annaba, Annaba, DZ | Tébessa, Tébessa, DZ",2,0.04,location
+"Douaouda, Tipaza, DZ",2,0.04,location
+"Alger, Alger, DZ | Mostaganem, Mostaganem, DZ",2,0.04,location
+"Alger, Alger, DZ | Boumerdès, Boumerdès, DZ",2,0.04,location
+"Algérie, DZ | Alger, Alger, DZ",2,0.04,location
+"Daïra Aïn Oulmane, Sétif, DZ | Aïn Oulmane, Sétif, DZ",2,0.04,location
+"Daïra Aïn Mlila, Oum El Bouaghi, DZ",2,0.04,location
+"Hadjout, Tipaza, DZ",2,0.04,location
+"Illizi, Illizi, DZ",2,0.04,location
+"Daïra Constantine, Constantine, DZ",2,0.04,location
+"Daïra Khemis El Khechna, Boumerdès, DZ | Khemis El Khechna, Boumerdès, DZ",2,0.04,location
+"Ouled Slama, Blida, DZ",2,0.04,location
+"Marhoum, Sidi Bel Abbès, DZ",2,0.04,location
+"Alger, Alger, DZ | Bir Mourad Raïs, Alger, DZ",2,0.04,location
+"Khenchela, Khenchela, DZ",2,0.04,location
+"M'Sila, M'Sila, DZ | M'sila, M'Sila, DZ | Daïra M'Sila, M'Sila, DZ",2,0.04,location
+"El Tarf, El Tarf, DZ | Annaba, Annaba, DZ",2,0.04,location
+"Freha, Tizi Ouzou, DZ",2,0.04,location
+"Aïn Defla, Aïn Defla, DZ",2,0.04,location
+"Bordj El Bahri, Alger, DZ",2,0.04,location
+"Annaba, Annaba, DZ | Sétif, Sétif, DZ | Constantine, Constantine, DZ",2,0.04,location
+"Ouled Fayet, Alger, DZ | Cheraga, Alger, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Oran, Oran, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Daïra Mohammadia, Mascara, DZ",1,0.02,location
+"Khemis Milana, Aïn Defla, DZ",1,0.02,location
+"Dély Brahim, Alger, DZ | Souidania, Alger, DZ",1,0.02,location
+"Daïra Bethioua, Oran, DZ",1,0.02,location
+"Béjaïa, Béjaïa, DZ | Oued Ghir, Béjaïa, DZ",1,0.02,location
+"Daïra Dar El Beïda, Alger, DZ | Dar El Beïda, Alger, DZ | Bordj El Bahri, Alger, DZ | Bordj El Kiffan, Alger, DZ | El Marsa, Alger, DZ | Mohammadia, Alger, DZ | Bab Ezzouar, Alger, DZ | Aïn Taya, Alger, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Alger Centre, Alger, DZ",1,0.02,location
+"Aïn Taya, Alger, DZ | Bordj El Bahri, Alger, DZ",1,0.02,location
+"Chaabet El Ameur, Boumerdès, DZ",1,0.02,location
+"Tizi Ouzou, Tizi Ouzou, DZ | Béjaïa, Béjaïa, DZ",1,0.02,location
+"Daïra Mansourah, Tlemcen, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Annaba, Annaba, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | Batna, Batna, DZ | Oran, Oran, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Blida, Blida, DZ | Chlef, Chlef, DZ",1,0.02,location
+"Alger, Alger, DZ | Alger Centre, Alger, DZ | Daïra Rouiba, Alger, DZ | Daïra Hussein Dey, Alger, DZ | Daïra El Harrach, Alger, DZ | Daïra Dar El Beïda, Alger, DZ",1,0.02,location
+"Blida, Blida, DZ | Batna, Batna, DZ",1,0.02,location
+"Annaba, Annaba, DZ | Daïra El Tarf, El Tarf, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Boumerdès, Boumerdès, DZ | Daïra Boudouaou, Boumerdès, DZ",1,0.02,location
+"Tipaza, Tipaza, DZ | Alger, Alger, DZ",1,0.02,location
+"Jijel, Jijel, DZ | Oran, Oran, DZ",1,0.02,location
+"Daïra Oran, Oran, DZ",1,0.02,location
+"Naâma, Naâma, DZ",1,0.02,location
+"Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | Algérie, DZ",1,0.02,location
+"Daïra Sétif, Sétif, DZ",1,0.02,location
+"Daïra M'Sila, M'Sila, DZ",1,0.02,location
+"Alger, Alger, DZ | M'Sila, M'Sila, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Draria, Alger, DZ",1,0.02,location
+"daïra Aïn Tedles, Mostaganem, DZ | Bouguirat, Mostaganem, DZ | daïra Bouguirat, Mostaganem, DZ | Mostaganem, Mostaganem, DZ | Mostaganem, Mostaganem, DZ | daïra Mostaganem, Mostaganem, DZ | Mazagran, Mostaganem, DZ | Aïn Nouïssy, Mostaganem, DZ",1,0.02,location
+"Oran, Oran, DZ | Mostaganem, Mostaganem, DZ | Alger, Alger, DZ | Blida, Blida, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Sétif, Sétif, DZ | Constantine, Constantine, DZ | Annaba, Annaba, DZ",1,0.02,location
+"Oran, Oran, DZ | Oran, Oran, DZ | Daïra Oran, Oran, DZ | Alger, Alger, DZ",1,0.02,location
+"Bouinan, Blida, DZ | Daïra Boufarik, Blida, DZ | Bougara, Blida, DZ | Larbaa, Blida, DZ | Meftah, Blida, DZ",1,0.02,location
+"Biskra, Biskra, DZ | Biskra, Biskra, DZ | Daïra Biskra, Biskra, DZ",1,0.02,location
+"Daïra Ouadhia, Tizi Ouzou, DZ | Daïra Ouacif, Tizi Ouzou, DZ | Daïra Aïn El Hammam, Tizi Ouzou, DZ | Daïra Boghni, Tizi Ouzou, DZ",1,0.02,location
+"Aïn Témouchent, Aïn Témouchent, DZ | Ain Temouchent, Aïn Témouchent, DZ | Daïra Ain Temouchent, Aïn Témouchent, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra El Harrach, Alger, DZ | Daïra Dar El Beïda, Alger, DZ | Daïra Baraki, Alger, DZ | Daïra Cheraga, Alger, DZ",1,0.02,location
+"El Khroub, Constantine, DZ | Daïra El Khroub, Constantine, DZ",1,0.02,location
+"El Eulma, Sétif, DZ | Daïra El Eulma, Sétif, DZ | Guelta Zerga, Sétif, DZ | Bazer Sakra, Sétif, DZ",1,0.02,location
+"Bazer Sakra, Sétif, DZ",1,0.02,location
+"Oran, Oran, DZ | Tafraoui, Oran, DZ",1,0.02,location
+"Ksar El Boukhari, Médéa, DZ",1,0.02,location
+"Bouira, Bouira, DZ | Boumerdès, Boumerdès, DZ | Algérie, DZ | Relizane, Relizane, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Médéa, Médéa, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Béjaïa, Béjaïa, DZ | Jijel, Jijel, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",1,0.02,location
+"Daïra Bir El Djir, Oran, DZ",1,0.02,location
+"Tissemsilt, Tissemsilt, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Daïra El Khroub, Constantine, DZ | Aïn Smara, Constantine, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Sétif, Sétif, DZ | Algérie, DZ",1,0.02,location
+"Birkhadem, Alger, DZ | Gué de Constantine, Alger, DZ",1,0.02,location
+"Aflou, Laghouat, DZ",1,0.02,location
+"Baba Hassen, Alger, DZ | Daïra Bir Mourad Rais, Alger, DZ",1,0.02,location
+"Daïra Laghouat, Laghouat, DZ | Daïra Tiaret, Tiaret, DZ",1,0.02,location
+"Béchar, Béchar, DZ | Béchar, Béchar, DZ | Daïra de Béchar, Béchar, DZ",1,0.02,location
+"Souk Ahras, Souk Ahras, DZ | daïra Sedrata, Souk Ahras, DZ | Sedrata, Souk Ahras, DZ | M'daourouch, Souk Ahras, DZ",1,0.02,location
+"El Oued, El Oued, DZ | Daïra El Oued, El Oued, DZ | El Oued, El Oued, DZ",1,0.02,location
+"Daïra Tlemcen, Tlemcen, DZ",1,0.02,location
+"daïra Mostaganem, Mostaganem, DZ",1,0.02,location
+"Dély Brahim, Alger, DZ | El Achour, Alger, DZ",1,0.02,location
+"Ouzellaguen, Béjaïa, DZ",1,0.02,location
+"Daïra Chetouane, Tlemcen, DZ",1,0.02,location
+"Adrar, Adrar, DZ | Daïra d'Adrar, Adrar, DZ | Adrar, Adrar, DZ",1,0.02,location
+"Ouargla, Ouargla, DZ | Ouargla, Ouargla, DZ",1,0.02,location
+"El Bayadh, El Bayadh, DZ | daïra El Bayadh, El Bayadh, DZ | El Bayadh, El Bayadh, DZ",1,0.02,location
+"Daïra Aïn Mlila, Oum El Bouaghi, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Bouira, Bouira, DZ | El Asnam, Bouira, DZ",1,0.02,location
+"Tébessa, Tébessa, DZ",1,0.02,location
+"Hammedi, Boumerdès, DZ | Dar El Beïda, Alger, DZ",1,0.02,location
+"Béjaïa, Béjaïa, DZ | Akbou, Béjaïa, DZ | Tazmalt, Béjaïa, DZ | Boudjellil, Béjaïa, DZ",1,0.02,location
+"Timimoune, Timimoune, DZ | Blida, Blida, DZ",1,0.02,location
+"Daïra Tigzirt, Tizi Ouzou, DZ",1,0.02,location
+"Ouled Moussa, Boumerdès, DZ | Boumerdès, Boumerdès, DZ | Reghaïa, Alger, DZ | Rouiba, Alger, DZ | Dar El Beïda, Alger, DZ",1,0.02,location
+"El Khroub, Constantine, DZ",1,0.02,location
+"Hydra, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Daïra Boumerdès, Boumerdès, DZ",1,0.02,location
+"Chlef, Chlef, DZ | Chlef, Chlef, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Annaba, Annaba, DZ | Béjaïa, Béjaïa, DZ",1,0.02,location
+"Dar El Beïda, Alger, DZ | Hammedi, Boumerdès, DZ",1,0.02,location
+"Blida, Blida, DZ | Blida, Blida, DZ",1,0.02,location
+"Tébessa, Tébessa, DZ | Sétif, Sétif, DZ | Béjaïa, Béjaïa, DZ | Biskra, Biskra, DZ | Bouira, Bouira, DZ | El Eulma, Sétif, DZ | Guelma, Guelma, DZ | Souk Ahras, Souk Ahras, DZ | Constantine, Constantine, DZ | Tizi Ouzou, Tizi Ouzou, DZ",1,0.02,location
+"El Tarf, El Tarf, DZ | Béjaïa, Béjaïa, DZ | Annaba, Annaba, DZ | Oran, Oran, DZ | Daïra Maghnia, Tlemcen, DZ",1,0.02,location
+"Béjaïa, Béjaïa, DZ | Constantine, Constantine, DZ | Jijel, Jijel, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Annaba, Annaba, DZ | Skikda, Skikda, DZ | Khenchela, Khenchela, DZ | Guelma, Guelma, DZ | Sétif, Sétif, DZ | Boumerdès, Boumerdès, DZ | Bouira, Bouira, DZ | Tébessa, Tébessa, DZ | Mila, Mila, DZ",1,0.02,location
+"Daïra El Affroun, Blida, DZ",1,0.02,location
+"Ouled Djellal, Ouled Djellal, DZ | Mascara, Mascara, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Daïra Constantine, Constantine, DZ | Constantine, Constantine, DZ | Daïra El Khroub, Constantine, DZ | El Khroub, Constantine, DZ | Ouled Rahmoun, Constantine, DZ | Aïn Smara, Constantine, DZ",1,0.02,location
+"Alger, Alger, DZ | Dar El Beïda, Alger, DZ | Oued Smar, Alger, DZ",1,0.02,location
+"Rahmania, Alger, DZ | Douera, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Bouira, Bouira, DZ | Boumerdès, Boumerdès, DZ | Tipaza, Tipaza, DZ | Blida, Blida, DZ",1,0.02,location
+"Annaba, Annaba, DZ | Constantine, Constantine, DZ | Batna, Batna, DZ | Sétif, Sétif, DZ | Skikda, Skikda, DZ | M'Sila, M'Sila, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",1,0.02,location
+"Alger, Alger, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Oran, Oran, DZ",1,0.02,location
+"Daïra Boutlelis, Oran, DZ",1,0.02,location
+"Rouiba, Alger, DZ | Daïra Rouiba, Alger, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Birine, Djelfa, DZ",1,0.02,location
+"Khenchela, Khenchela, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Annaba, Annaba, DZ | Alger, Alger, DZ",1,0.02,location
+"Guidjel, Sétif, DZ",1,0.02,location
+"El Outaya, Biskra, DZ",1,0.02,location
+"Daïra Annaba, Annaba, DZ | El Tarf, El Tarf, DZ",1,0.02,location
+"Daïra Annaba, Annaba, DZ | Annaba, Annaba, DZ",1,0.02,location
+"El Eulma, Sétif, DZ | Daïra El Eulma, Sétif, DZ | Bazer Sakra, Sétif, DZ | Guelta Zerga, Sétif, DZ",1,0.02,location
+"El Tarf, El Tarf, DZ | Annaba, Annaba, DZ | El Tarf, El Tarf, DZ | Annaba, Annaba, DZ",1,0.02,location
+"Ouled Fayet, Alger, DZ | Draria, Alger, DZ | Cheraga, Alger, DZ | Baba Hassen, Alger, DZ",1,0.02,location
+"Mostaganem, Mostaganem, DZ | daïra Mostaganem, Mostaganem, DZ | Mostaganem, Mostaganem, DZ",1,0.02,location
+"Toudja, Béjaïa, DZ",1,0.02,location
+"Djanet, Djanet, DZ",1,0.02,location
+"M'Sila, M'Sila, DZ | Rouiba, Alger, DZ | Daïra Dar El Beïda, Alger, DZ | Daïra El Harrach, Alger, DZ",1,0.02,location
+"Oran, Oran, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Tlemcen, Tlemcen, DZ | Khenchela, Khenchela, DZ | Batna, Batna, DZ",1,0.02,location
+"Draria, Alger, DZ | El Achour, Alger, DZ | Daïra Cheraga, Alger, DZ | Ouled Fayet, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra El Harrach, Alger, DZ",1,0.02,location
+"Chlef, Chlef, DZ | Chlef, Chlef, DZ | El Attaf, Aïn Defla, DZ | Oued Rhiou, Relizane, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Sétif, Sétif, DZ",1,0.02,location
+"Timimoune, Timimoune, DZ | Ouargla, Ouargla, DZ",1,0.02,location
+"Daïra Koléa, Tipaza, DZ",1,0.02,location
+"Daïra Khemis El Khechna, Boumerdès, DZ | Daïra Boudouaou, Boumerdès, DZ | Larbatache, Boumerdès, DZ | Ouled Moussa, Boumerdès, DZ | Hammedi, Boumerdès, DZ | Khemis El Khechna, Boumerdès, DZ | Boudouaou, Boumerdès, DZ | Ouled Haddadj, Boumerdès, DZ | Boudouaou El Bahri, Boumerdès, DZ",1,0.02,location
+"Daïra Bou Sâada, M'Sila, DZ | Bou Saâda, M'Sila, DZ",1,0.02,location
+"Souk Ahras, Souk Ahras, DZ | El Tarf, El Tarf, DZ",1,0.02,location
+"Algérie, DZ | Ar Riyad, Ar Riyad, DZ",1,0.02,location
+"Oran, Oran, DZ | Daïra Oued Tlelat, Oran, DZ",1,0.02,location
+"Oran, Oran, DZ | Tlemcen, Tlemcen, DZ | Mostaganem, Mostaganem, DZ | Aïn Témouchent, Aïn Témouchent, DZ",1,0.02,location
+"Oran, Oran, DZ | Chlef, Chlef, DZ | Mostaganem, Mostaganem, DZ",1,0.02,location
+"Tlemcen, Tlemcen, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Aïn Témouchent, Aïn Témouchent, DZ | Saïda, Saïda, DZ",1,0.02,location
+"Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | M'Sila, M'Sila, DZ | Bouira, Bouira, DZ",1,0.02,location
+"Souk Ahras, Souk Ahras, DZ",1,0.02,location
+"Alger, Alger, DZ | Annaba, Annaba, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Tafraoui, Oran, DZ | Sidi Chami, Oran, DZ",1,0.02,location
+"Kouba, Alger, DZ | Birkhadem, Alger, DZ",1,0.02,location
+"Daïra Ténès, Chlef, DZ",1,0.02,location
+"Blida, Blida, DZ | Daïra Boumerdès, Boumerdès, DZ",1,0.02,location
+"Daïra Ghardaia, Ghardaïa, DZ",1,0.02,location
+"Guelma, Guelma, DZ | Guelma, Guelma, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Dar El Beïda, Alger, DZ | Daïra Draria, Alger, DZ | Daïra Cheraga, Alger, DZ",1,0.02,location
+"Béjaïa, Béjaïa, DZ | Daïra Béjaïa, Béjaïa, DZ | Béjaïa, Béjaïa, DZ",1,0.02,location
+"Mersat El Hadjadj, Oran, DZ",1,0.02,location
+"Chaïba, Tipaza, DZ",1,0.02,location
+"Daïra de Mascara, Mascara, DZ | Saïda, Saïda, DZ",1,0.02,location
+"Oran, Oran, DZ | Mersat El Hadjadj, Oran, DZ",1,0.02,location
+"Blida, Blida, DZ | Tizi Ouzou, Tizi Ouzou, DZ",1,0.02,location
+"Daïra Dar El Beïda, Alger, DZ | Bab Ezzouar, Alger, DZ | Oued Smar, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Annaba, Annaba, DZ | Sétif, Sétif, DZ | Tlemcen, Tlemcen, DZ",1,0.02,location
+"Casablanca, Casablanca, DZ",1,0.02,location
+"Bordj El Kiffan, Alger, DZ | Bordj El Bahri, Alger, DZ",1,0.02,location
+"Oued Smar, Alger, DZ | Bab Ezzouar, Alger, DZ | Daïra Dar El Beïda, Alger, DZ",1,0.02,location
+"Tizi Rached, Tizi Ouzou, DZ",1,0.02,location
+"Ghardaïa, Ghardaïa, DZ | Ghardaïa, Ghardaïa, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Mila, Mila, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Boumerdès, Boumerdès, DZ | Daïra Boumerdès, Boumerdès, DZ",1,0.02,location
+"El Tarf, El Tarf, DZ | Annaba, Annaba, DZ | Souk Ahras, Souk Ahras, DZ | Guelma, Guelma, DZ",1,0.02,location
+"Bouira, Bouira, DZ | Boumerdès, Boumerdès, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Béjaïa, Béjaïa, DZ | Jijel, Jijel, DZ | Sétif, Sétif, DZ | Constantine, Constantine, DZ | Annaba, Annaba, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | Souk Ahras, Souk Ahras, DZ | El Tarf, El Tarf, DZ | Batna, Batna, DZ",1,0.02,location
+"Biskra, Biskra, DZ | Djelfa, Djelfa, DZ | Bou Saâda, M'Sila, DZ | Ghardaïa, Ghardaïa, DZ | El Oued, El Oued, DZ | Ouargla, Ouargla, DZ",1,0.02,location
+"Alger, Alger, DZ | Tipaza, Tipaza, DZ | Cherchell, Tipaza, DZ | Blida, Blida, DZ | Aïn Defla, Aïn Defla, DZ | Boumerdès, Boumerdès, DZ",1,0.02,location
+"Rahmania, Alger, DZ | Cheraga, Alger, DZ",1,0.02,location
+"Oran, Oran, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Mostaganem, Mostaganem, DZ | Mascara, Mascara, DZ | Chlef, Chlef, DZ | Blida, Blida, DZ | Tiaret, Tiaret, DZ | Tlemcen, Tlemcen, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Annaba, Annaba, DZ | Béjaïa, Béjaïa, DZ | Constantine, Constantine, DZ | Mila, Mila, DZ",1,0.02,location
+"Bab El Oued, Alger, DZ",1,0.02,location
+"Egypte, DZ | Jordanie, DZ",1,0.02,location
+"Berrouaghia, Médéa, DZ | Staoueli, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Oued Smar, Alger, DZ | Bab Ezzouar, Alger, DZ",1,0.02,location
+"Daïra El Eulma, Sétif, DZ | El Eulma, Sétif, DZ | Bir El Arch, Sétif, DZ | Belaa, Sétif, DZ",1,0.02,location
+"Bir Mourad Raïs, Alger, DZ | Birkhadem, Alger, DZ",1,0.02,location
+"Daïra Ben M'Hidi, El Tarf, DZ",1,0.02,location
+"Daïra Bou Ismaïl, Tipaza, DZ",1,0.02,location
+"El Abiodh Sidi Cheikh, El Bayadh, DZ",1,0.02,location
+"Aïn Benian, Alger, DZ | Daïra Cheraga, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Ouled Fayet, Alger, DZ | Bab Ezzouar, Alger, DZ | Bouira, Bouira, DZ | Mostaganem, Mostaganem, DZ | Oran, Oran, DZ",1,0.02,location
+"Alger, Alger, DZ | Birkhadem, Alger, DZ",1,0.02,location
+"Daïra Béjaïa, Béjaïa, DZ",1,0.02,location
+"Aïn Defla, Aïn Defla, DZ | Chlef, Chlef, DZ",1,0.02,location
+"Relizane, Relizane, DZ | Mostaganem, Mostaganem, DZ | Mascara, Mascara, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ",1,0.02,location
+"Chlef, Chlef, DZ | Chettia, Chlef, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Batna, Batna, DZ",1,0.02,location
+"Daïra Oued Rhiou, Relizane, DZ",1,0.02,location
+"Bouzegza Keddara, Boumerdès, DZ",1,0.02,location
+"Daïra Akbou, Béjaïa, DZ | Akbou, Béjaïa, DZ",1,0.02,location
+"Cheraga, Alger, DZ | Tipaza, Tipaza, DZ",1,0.02,location
+"Annaba, Annaba, DZ | Annaba, Annaba, DZ",1,0.02,location
+"Relizane, Relizane, DZ",1,0.02,location
+"Alger, Alger, DZ | Constantine, Constantine, DZ | Relizane, Relizane, DZ",1,0.02,location
+"Daïra M'Chedallah, Bouira, DZ",1,0.02,location
+"Aïn Oulmane, Sétif, DZ | Daïra Aïn Oulmane, Sétif, DZ",1,0.02,location
+"Daïra Bab El Oued, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Daïra Ouled Yaïch, Blida, DZ",1,0.02,location
+"Médéa, Médéa, DZ | Aïn Defla, Aïn Defla, DZ",1,0.02,location
+"In Amenas, Illizi, DZ",1,0.02,location
+"Ben Khellil, Blida, DZ",1,0.02,location
+"Chebli, Blida, DZ",1,0.02,location
+"Algérie, DZ | Alger, Alger, DZ | Blida, Blida, DZ | Daïra Koléa, Tipaza, DZ",1,0.02,location
+"Aïn Oulmane, Sétif, DZ",1,0.02,location
+"Oran, Oran, DZ | Mostaganem, Mostaganem, DZ",1,0.02,location
+"El Ma Labiodh, Tébessa, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Sétif, Sétif, DZ | Tlemcen, Tlemcen, DZ",1,0.02,location
+"Oran, Oran, DZ | Daïra Oran, Oran, DZ | Oran, Oran, DZ",1,0.02,location
+"Draria, Alger, DZ | El Achour, Alger, DZ | Birkhadem, Alger, DZ",1,0.02,location
+"Oran, Oran, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Daïra Ksar El Boukhari, Médéa, DZ",1,0.02,location
+"Sidi Chami, Oran, DZ | Oran, Oran, DZ | Tafraoui, Oran, DZ",1,0.02,location
+"Djelfa, Djelfa, DZ | Daïra Djelfa, Djelfa, DZ | Djelfa, Djelfa, DZ",1,0.02,location
+"Daïra Bir Mourad Rais, Alger, DZ | Bir Mourad Raïs, Alger, DZ | Gué de Constantine, Alger, DZ | Birkhadem, Alger, DZ | Daïra Hussein Dey, Alger, DZ | Daïra El Harrach, Alger, DZ | Daïra Baraki, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Algérie, DZ | Alger Centre, Alger, DZ | Daïra Sidi M'Hamed, Alger, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Boumerdès, Boumerdès, DZ",1,0.02,location
+"Khemis El Khechna, Boumerdès, DZ | Daïra Khemis El Khechna, Boumerdès, DZ",1,0.02,location
+"Alger, Alger, DZ | Béjaïa, Béjaïa, DZ | Algérie, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Boumedfaa, Aïn Defla, DZ | Daïra Boumerdès, Boumerdès, DZ",1,0.02,location
+"Alger, Alger, DZ | Blida, Blida, DZ | Tipaza, Tipaza, DZ",1,0.02,location
+"Dar El Beïda, Alger, DZ | Daïra Dar El Beïda, Alger, DZ | Bordj El Bahri, Alger, DZ | Bordj El Kiffan, Alger, DZ | Mohammadia, Alger, DZ | Bab Ezzouar, Alger, DZ | Aïn Taya, Alger, DZ",1,0.02,location
+"Draa Ben Khedda, Tizi Ouzou, DZ",1,0.02,location
+"Touggourt, Touggourt, DZ | El Oued, El Oued, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | Oran, Oran, DZ | Djelfa, Djelfa, DZ",1,0.02,location
+"Tizi Ouzou, Tizi Ouzou, DZ | Blida, Blida, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",1,0.02,location
+"Daïra Batna, Batna, DZ",1,0.02,location
+"Blida, Blida, DZ | Daïra Blida, Blida, DZ | Blida, Blida, DZ",1,0.02,location
+"M'sila, M'Sila, DZ",1,0.02,location
+"Ghardaïa, Ghardaïa, DZ | Daïra Ghardaia, Ghardaïa, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Batna, Batna, DZ | El Oued, El Oued, DZ | Tizi Ouzou, Tizi Ouzou, DZ",1,0.02,location
+"Ouargla, Ouargla, DZ | Daïra Ouargla, Ouargla, DZ",1,0.02,location
+"Aflou, Laghouat, DZ | Daïra Aflou, Laghouat, DZ",1,0.02,location
+"Sidi Amar, Tipaza, DZ | Tipaza, Tipaza, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Koléa, Tipaza, DZ",1,0.02,location
+"Oran, Oran, DZ | Aïn Témouchent, Aïn Témouchent, DZ",1,0.02,location
+"Biskra, Biskra, DZ | Khenchela, Khenchela, DZ | Mostaganem, Mostaganem, DZ | Bouira, Bouira, DZ | Daïra El Eulma, Sétif, DZ",1,0.02,location
+"Béjaïa, Béjaïa, DZ | M'Sila, M'Sila, DZ | Sétif, Sétif, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ",1,0.02,location
+"Oran, Oran, DZ | Chlef, Chlef, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Blida, Blida, DZ | Constantine, Constantine, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Alger, Alger, DZ | Blida, Blida, DZ | Médéa, Médéa, DZ | Djelfa, Djelfa, DZ | Boumerdès, Boumerdès, DZ",1,0.02,location
+"Oum El Bouaghi, Oum El Bouaghi, DZ",1,0.02,location
+"Alger, Alger, DZ | Béjaïa, Béjaïa, DZ | Tizi Ouzou, Tizi Ouzou, DZ",1,0.02,location
+"Médéa, Médéa, DZ",1,0.02,location
+"Oued Smar, Alger, DZ | Daïra Dar El Beïda, Alger, DZ | Bouira, Bouira, DZ | Bouira, Bouira, DZ | Daïra Bouira, Bouira, DZ",1,0.02,location
+"Daïra Sidi Bel Abbès, Sidi Bel Abbès, DZ",1,0.02,location
+"Barika, Batna, DZ",1,0.02,location
+"Bir Mourad Raïs, Alger, DZ | Birkhadem, Alger, DZ | Alger Centre, Alger, DZ",1,0.02,location
+"Chlef, Chlef, DZ | Daïra Chlef, Chlef, DZ",1,0.02,location
+"Daïra Hassi Messaoud, Ouargla, DZ | Daïra Ouargla, Ouargla, DZ | Ouargla, Ouargla, DZ",1,0.02,location
+"Cheraga, Alger, DZ | Ouled Fayet, Alger, DZ | Dély Brahim, Alger, DZ",1,0.02,location
+"Djelfa, Djelfa, DZ | Oumache, Biskra, DZ",1,0.02,location
+"Aïn El Bia, Oran, DZ",1,0.02,location
+"Boudjellil, Béjaïa, DZ",1,0.02,location
+"Alger, Alger, DZ | Tipaza, Tipaza, DZ | Boumerdès, Boumerdès, DZ",1,0.02,location
+"Tlemcen, Tlemcen, DZ | Tlemcen, Tlemcen, DZ | Daïra Tlemcen, Tlemcen, DZ",1,0.02,location
+"Alger, Alger, DZ | Dar El Beïda, Alger, DZ | Reghaïa, Alger, DZ | Rouiba, Alger, DZ | Bab Ezzouar, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Bir Mourad Rais, Alger, DZ | Birkhadem, Alger, DZ",1,0.02,location
+"Dar El Beïda, Alger, DZ | Oued Smar, Alger, DZ | Bouira, Bouira, DZ | Bouira, Bouira, DZ | Daïra Bouira, Bouira, DZ",1,0.02,location
+"Alger, Alger, DZ | Annaba, Annaba, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Annaba, Annaba, DZ | Skikda, Skikda, DZ | Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | Oum El Bouaghi, Oum El Bouaghi, DZ | Daïra Aïn Mlila, Oum El Bouaghi, DZ | Sétif, Sétif, DZ | Batna, Batna, DZ",1,0.02,location
+"Daïra Akbou, Béjaïa, DZ | Béjaïa, Béjaïa, DZ",1,0.02,location
+"Bouinan, Blida, DZ | Blida, Blida, DZ",1,0.02,location
+"Alger, Alger, DZ | Daïra Hussein Dey, Alger, DZ | Daïra Sidi M'Hamed, Alger, DZ | Daïra Bab El Oued, Alger, DZ | Daïra Bir Mourad Rais, Alger, DZ | Daïra Dar El Beïda, Alger, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Constantine, Constantine, DZ | Skikda, Skikda, DZ | Annaba, Annaba, DZ | El Tarf, El Tarf, DZ | Souk Ahras, Souk Ahras, DZ | Béjaïa, Béjaïa, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Boumerdès, Boumerdès, DZ",1,0.02,location
+"Djelfa, Djelfa, DZ | M'Sila, M'Sila, DZ | Biskra, Biskra, DZ | Batna, Batna, DZ | Laghouat, Laghouat, DZ | Ghardaïa, Ghardaïa, DZ | El Bayadh, El Bayadh, DZ",1,0.02,location
+"Oran, Oran, DZ | Tipaza, Tipaza, DZ | Mostaganem, Mostaganem, DZ | Tlemcen, Tlemcen, DZ | Sidi Bel Abbès, Sidi Bel Abbès, DZ | Aïn Témouchent, Aïn Témouchent, DZ",1,0.02,location
+"Alger, Alger, DZ | Hassi Messaoud, Ouargla, DZ",1,0.02,location
+"Daïra El Kseur, Béjaïa, DZ",1,0.02,location
+"Oued Tlelat, Oran, DZ",1,0.02,location
+"Chlef, Chlef, DZ | Chlef, Chlef, DZ | Daïra Chlef, Chlef, DZ | Daïra Oued Fodda, Chlef, DZ | Oum Drou, Chlef, DZ | Sendjas, Chlef, DZ | Boukadir, Chlef, DZ | Chettia, Chlef, DZ | Beni Rachid, Chlef, DZ | Daïra El Karimia, Chlef, DZ | Ouled Abbes, Chlef, DZ | Oued Fodda, Chlef, DZ | Labiodh Medjadja, Chlef, DZ | Ouled Fares, Chlef, DZ | Sobha, Chlef, DZ | Daïra Ouled Ben Abdelkader, Chlef, DZ | Daïra Beni Haoua, Chlef, DZ | Daïra Zeboudja, Chlef, DZ | Daïra Ténès, Chlef, DZ | Daïra Abou El Hassen, Chlef, DZ | Daïra El Marsa, Chlef, DZ | Daïra Taougrite, Chlef, DZ | Daïra Aïn Merane, Chlef, DZ | Daïra Ouled Fares, Chlef, DZ | Daïra Boukadir, Chlef, DZ",1,0.02,location
+"Alger, Alger, DZ | Oued Smar, Alger, DZ",1,0.02,location
+"Daïra Hassi Bahbah, Djelfa, DZ",1,0.02,location
+"Bordj Bou Arreridj, Bordj Bou Arreridj, DZ | M'Sila, M'Sila, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Sig, Mascara, DZ",1,0.02,location
+"Daïra Bougara, Blida, DZ",1,0.02,location
+"Constantine, Constantine, DZ | Mila, Mila, DZ | Tébessa, Tébessa, DZ",1,0.02,location
+"Aïn Arnat, Sétif, DZ",1,0.02,location
+"Boumerdès, Boumerdès, DZ | Daïra Boudouaou, Boumerdès, DZ",1,0.02,location
+"Oued Koreiche, Alger, DZ",1,0.02,location
+"Annaba, Annaba, DZ | El Tarf, El Tarf, DZ",1,0.02,location
+"Laghouat, Laghouat, DZ | El Oued, El Oued, DZ | Ouargla, Ouargla, DZ | Tamanrasset, Tamanrasset, DZ | Timimoune, Timimoune, DZ | Touggourt, Touggourt, DZ",1,0.02,location
+"Hassi Messaoud, Ouargla, DZ | Alger, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Birtouta, Alger, DZ",1,0.02,location
+"Cheraga, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Draria, Alger, DZ | El Achour, Alger, DZ | Baba Hassen, Alger, DZ | Khraïssia, Alger, DZ | Douera, Alger, DZ | Daïra Draria, Alger, DZ",1,0.02,location
+"Ouled Djellal, Ouled Djellal, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Annaba, Annaba, DZ",1,0.02,location
+"Birtouta, Alger, DZ | Ouled Chebel, Alger, DZ",1,0.02,location
+"Sidi Bel Abbès, Sidi Bel Abbès, DZ | Daïra Sidi Bel Abbès, Sidi Bel Abbès, DZ | Aïn Témouchent, Aïn Témouchent, DZ",1,0.02,location
+"Alger, Alger, DZ | Annaba, Annaba, DZ | Béjaïa, Béjaïa, DZ | Oran, Oran, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Constantine, Constantine, DZ | Batna, Batna, DZ | Sétif, Sétif, DZ | Tizi Ouzou, Tizi Ouzou, DZ",1,0.02,location
+"Laghouat, Laghouat, DZ",1,0.02,location
+"Djelfa, Djelfa, DZ | Laghouat, Laghouat, DZ",1,0.02,location
+"Oran, Oran, DZ | Daïra Bir El Djir, Oran, DZ",1,0.02,location
+"Daïra Arzew, Oran, DZ | Daïra Bethioua, Oran, DZ | Oran, Oran, DZ",1,0.02,location
+"Sidi Khettab, Relizane, DZ",1,0.02,location
+"Tizi Ouzou, Tizi Ouzou, DZ | Boumerdès, Boumerdès, DZ | Bouira, Bouira, DZ",1,0.02,location
+"Alger Centre, Alger, DZ | Birkhadem, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Hassi Ben Abdellah, Ouargla, DZ",1,0.02,location
+"Biskra, Biskra, DZ | Mascara, Mascara, DZ",1,0.02,location
+"Sétif, Sétif, DZ | Alger, Alger, DZ",1,0.02,location
+"Daïra Sétif, Sétif, DZ | Sétif, Sétif, DZ",1,0.02,location
+"Daïra Hammam Bou Hadjar, Aïn Témouchent, DZ",1,0.02,location
+"Bordj El Kiffan, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Eucalyptus, Alger, DZ | Saoula, Alger, DZ | Gué de Constantine, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | Blida, Blida, DZ | Sétif, Sétif, DZ | Batna, Batna, DZ | Tizi Ouzou, Tizi Ouzou, DZ | Oran, Oran, DZ | Chlef, Chlef, DZ | Tlemcen, Tlemcen, DZ | Constantine, Constantine, DZ | Annaba, Annaba, DZ",1,0.02,location
+"Daïra Mouzaia, Blida, DZ",1,0.02,location
+"Kouba, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Oued Smar, Alger, DZ | Dar El Beïda, Alger, DZ | Alger, Alger, DZ",1,0.02,location
+"Alger, Alger, DZ | El Biar, Alger, DZ",1,0.02,location
+"Khenchela, Khenchela, DZ | Khenchela, Khenchela, DZ | Daïra Khenchela, Khenchela, DZ",1,0.02,location
+"Daïra Aïn Arnat, Sétif, DZ",1,0.02,location
+"Blida, Blida, DZ | Oran, Oran, DZ",1,0.02,location
+"Tlemcen, Tlemcen, DZ | Daïra Ghazaouet, Tlemcen, DZ | Daïra Bab El Assa, Tlemcen, DZ",1,0.02,location
+"Alger, Alger, DZ | Oran, Oran, DZ | Sétif, Sétif, DZ | Béjaïa, Béjaïa, DZ | Constantine, Constantine, DZ",1,0.02,location
+"Daïra Sidi Amar, Tipaza, DZ | Tipaza, Tipaza, DZ",1,0.02,location
+"Mostaganem, Mostaganem, DZ | Relizane, Relizane, DZ",1,0.02,location
+"Daïra Sétif, Sétif, DZ | Daïra Constantine, Constantine, DZ",1,0.02,location
+"Saïda, Saïda, DZ",1,0.02,location
+"Daïra Djelfa, Djelfa, DZ | Alger, Alger, DZ",1,0.02,location
+"Daïra Aïn Oussara, Djelfa, DZ",1,0.02,location
+"Ouled Fadel, Batna, DZ",1,0.02,location
+TEMPORARY,2558,56.31,contract_type
+FULL_TIME,1934,42.57,contract_type
+CONTRACTOR,29,0.64,contract_type
+OTHER,11,0.24,contract_type
+INTERN,11,0.24,contract_type
+Confirmé / Expérimenté,2250,49.53,position_level
+Débutant / Junior,582,12.81,position_level
+Débutant / Junior | Confirmé / Expérimenté,278,6.12,position_level
+Responsable d'Équipe,228,5.02,position_level
+Manager / Responsable Département,209,4.6,position_level
+Jeune Diplômé,106,2.33,position_level
+Confirmé / Expérimenté | Débutant / Junior,81,1.78,position_level
+Responsable d'Équipe | Confirmé / Expérimenté,76,1.67,position_level
+Débutant / Junior | Jeune Diplômé,65,1.43,position_level
+Cadre Dirigeant,63,1.39,position_level
+Confirmé / Expérimenté | Responsable d'Équipe,54,1.19,position_level
+Jeune Diplômé | Débutant / Junior,43,0.95,position_level
+Débutant / Junior | Confirmé / Expérimenté | Jeune Diplômé,40,0.88,position_level
+Manager / Responsable Département | Confirmé / Expérimenté,36,0.79,position_level
+Jeune Diplômé | Confirmé / Expérimenté,33,0.73,position_level
+Confirmé / Expérimenté | Jeune Diplômé,33,0.73,position_level
+Confirmé / Expérimenté | Manager / Responsable Département,33,0.73,position_level
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté,27,0.59,position_level
+Responsable d'Équipe | Manager / Responsable Département,27,0.59,position_level
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté,16,0.35,position_level
+Cadre Dirigeant | Manager / Responsable Département,14,0.31,position_level
+Manager / Responsable Département | Responsable d'Équipe,14,0.31,position_level
+Débutant / Junior | Responsable d'Équipe,12,0.26,position_level
+Manager / Responsable Département | Confirmé / Expérimenté | Responsable d'Équipe,11,0.24,position_level
+Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe,11,0.24,position_level
+Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé,9,0.2,position_level
+Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département,9,0.2,position_level
+Manager / Responsable Département | Cadre Dirigeant,9,0.2,position_level
+Jeune Diplômé | Confirmé / Expérimenté | Débutant / Junior,8,0.18,position_level
+Confirmé / Expérimenté | Cadre Dirigeant,7,0.15,position_level
+Confirmé / Expérimenté | Responsable d'Équipe | Manager / Responsable Département,7,0.15,position_level
+Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté,7,0.15,position_level
+Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté,6,0.13,position_level
+Confirmé / Expérimenté | Débutant / Junior | Jeune Diplômé,5,0.11,position_level
+Jeune Diplômé | Débutant / Junior | Confirmé / Expérimenté,5,0.11,position_level
+Confirmé / Expérimenté | Jeune Diplômé | Débutant / Junior,5,0.11,position_level
+Stagiaire / Etudiant,5,0.11,position_level
+Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département,5,0.11,position_level
+Cadre Dirigeant | Responsable d'Équipe,4,0.09,position_level
+Débutant / Junior | Responsable d'Équipe | Confirmé / Expérimenté,4,0.09,position_level
+Cadre Dirigeant | Confirmé / Expérimenté,4,0.09,position_level
+Responsable d'Équipe | Cadre Dirigeant,4,0.09,position_level
+Responsable d'Équipe | Confirmé / Expérimenté | Cadre Dirigeant,3,0.07,position_level
+Cadre Dirigeant | Responsable d'Équipe | Manager / Responsable Département,3,0.07,position_level
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département | Stagiaire / Etudiant | Cadre Dirigeant | Responsable d'Équipe | Débutant / Junior,3,0.07,position_level
+Manager / Responsable Département | Responsable d'Équipe | Confirmé / Expérimenté,3,0.07,position_level
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant,3,0.07,position_level
+Débutant / Junior | Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé,3,0.07,position_level
+Manager / Responsable Département | Responsable d'Équipe | Cadre Dirigeant,2,0.04,position_level
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04,position_level
+Débutant / Junior | Responsable d'Équipe | Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé,2,0.04,position_level
+Manager / Responsable Département | Responsable d'Équipe | Confirmé / Expérimenté | Jeune Diplômé,2,0.04,position_level
+Débutant / Junior | Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04,position_level
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,2,0.04,position_level
+Responsable d'Équipe | Débutant / Junior | Confirmé / Expérimenté,2,0.04,position_level
+Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,2,0.04,position_level
+Confirmé / Expérimenté | Responsable d'Équipe | Cadre Dirigeant,2,0.04,position_level
+Cadre Dirigeant | Manager / Responsable Département | Confirmé / Expérimenté | Responsable d'Équipe,2,0.04,position_level
+Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant,2,0.04,position_level
+Jeune Diplômé | Stagiaire / Etudiant,2,0.04,position_level
+Débutant / Junior | Manager / Responsable Département | Jeune Diplômé,1,0.02,position_level
+Cadre Dirigeant | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02,position_level
+Responsable d'Équipe | Débutant / Junior | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02,position_level
+Confirmé / Expérimenté | Jeune Diplômé | Manager / Responsable Département,1,0.02,position_level
+Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe | Cadre Dirigeant,1,0.02,position_level
+Confirmé / Expérimenté | Cadre Dirigeant | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02,position_level
+Jeune Diplômé | Débutant / Junior | Cadre Dirigeant,1,0.02,position_level
+Cadre Dirigeant | Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département,1,0.02,position_level
+Stagiaire / Etudiant | Jeune Diplômé | Débutant / Junior,1,0.02,position_level
+Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé | Confirmé / Expérimenté,1,0.02,position_level
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département,1,0.02,position_level
+Jeune Diplômé | Stagiaire / Etudiant | Débutant / Junior | Confirmé / Expérimenté,1,0.02,position_level
+Responsable d'Équipe | Manager / Responsable Département | Débutant / Junior | Jeune Diplômé,1,0.02,position_level
+Responsable d'Équipe | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02,position_level
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02,position_level
+Manager / Responsable Département | Débutant / Junior | Stagiaire / Etudiant | Jeune Diplômé,1,0.02,position_level
+Jeune Diplômé | Confirmé / Expérimenté | Manager / Responsable Département | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02,position_level
+Confirmé / Expérimenté | Responsable d'Équipe | Jeune Diplômé,1,0.02,position_level
+Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,1,0.02,position_level
+Jeune Diplômé | Débutant / Junior | Responsable d'Équipe,1,0.02,position_level
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Jeune Diplômé | Stagiaire / Etudiant,1,0.02,position_level
+Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe | Débutant / Junior,1,0.02,position_level
+Stagiaire / Etudiant | Confirmé / Expérimenté | Débutant / Junior | Jeune Diplômé,1,0.02,position_level
+Stagiaire / Etudiant | Confirmé / Expérimenté | Jeune Diplômé | Manager / Responsable Département | Cadre Dirigeant | Responsable d'Équipe,1,0.02,position_level
+Stagiaire / Etudiant | Jeune Diplômé,1,0.02,position_level
+Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02,position_level
+Jeune Diplômé | Responsable d'Équipe | Débutant / Junior,1,0.02,position_level
+Responsable d'Équipe | Confirmé / Expérimenté | Manager / Responsable Département | Cadre Dirigeant,1,0.02,position_level
+Confirmé / Expérimenté | Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant,1,0.02,position_level
+Débutant / Junior | Stagiaire / Etudiant,1,0.02,position_level
+Débutant / Junior | Jeune Diplômé | Confirmé / Expérimenté | Stagiaire / Etudiant,1,0.02,position_level
+Débutant / Junior | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02,position_level
+Débutant / Junior | Confirmé / Expérimenté | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Manager / Responsable Département | Responsable d'Équipe,1,0.02,position_level
+Manager / Responsable Département | Confirmé / Expérimenté | Cadre Dirigeant,1,0.02,position_level
+Confirmé / Expérimenté | Jeune Diplômé | Cadre Dirigeant | Responsable d'Équipe,1,0.02,position_level
+Confirmé / Expérimenté | Responsable d'Équipe | Manager / Responsable Département | Cadre Dirigeant,1,0.02,position_level
+Débutant / Junior | Cadre Dirigeant | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant,1,0.02,position_level
+Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté | Jeune Diplômé,1,0.02,position_level
+Confirmé / Expérimenté | Responsable d'Équipe | Cadre Dirigeant | Stagiaire / Etudiant | Manager / Responsable Département | Jeune Diplômé | Débutant / Junior,1,0.02,position_level
+Confirmé / Expérimenté | Débutant / Junior | Responsable d'Équipe,1,0.02,position_level
+Débutant / Junior | Manager / Responsable Département | Stagiaire / Etudiant | Jeune Diplômé,1,0.02,position_level
+Cadre Dirigeant | Stagiaire / Etudiant,1,0.02,position_level
+Cadre Dirigeant | Responsable d'Équipe | Manager / Responsable Département | Confirmé / Expérimenté,1,0.02,position_level
+Jeune Diplômé | Débutant / Junior | Stagiaire / Etudiant,1,0.02,position_level
+Manager / Responsable Département | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02,position_level
+Cadre Dirigeant | Débutant / Junior | Responsable d'Équipe,1,0.02,position_level
+Confirmé / Expérimenté | Débutant / Junior | Stagiaire / Etudiant,1,0.02,position_level
+Débutant / Junior | Responsable d'Équipe | Cadre Dirigeant | Confirmé / Expérimenté,1,0.02,position_level
+Débutant / Junior | Cadre Dirigeant | Manager / Responsable Département,1,0.02,position_level
+Confirmé / Expérimenté | Débutant / Junior | Manager / Responsable Département,1,0.02,position_level
+"Master 2, Ingéniorat, Bac + 5",955,21.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",433,9.53,education
+"Licence (LMD), Bac + 3",408,8.98,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",202,4.45,education
+"Master 1, Licence Bac + 4",163,3.59,education
+TS Bac +2,138,3.04,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",121,2.66,education
+Formation Professionnelle,117,2.58,education
+"TS Bac +2 | Licence (LMD), Bac + 3",109,2.4,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",96,2.11,education
+Niveau Terminal,88,1.94,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",84,1.85,education
+Niveau Secondaire,82,1.8,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",59,1.3,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3",51,1.12,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",44,0.97,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",42,0.92,education
+Doctorat,38,0.84,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",37,0.81,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",35,0.77,education
+Baccalauréat,33,0.73,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",33,0.73,education
+"Licence (LMD), Bac + 3 | TS Bac +2",29,0.64,education
+Certification,25,0.55,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3",25,0.55,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",23,0.51,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",22,0.48,education
+Formation Professionnelle | Certification,22,0.48,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",22,0.48,education
+Not specified,19,0.42,education
+"Master 2, Ingéniorat, Bac + 5 | Doctorat",19,0.42,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",19,0.42,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2",17,0.37,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",15,0.33,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",15,0.33,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat,14,0.31,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3",13,0.29,education
+Certification | Formation Professionnelle,13,0.29,education
+TS Bac +2 | Formation Professionnelle,13,0.29,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2,13,0.29,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",12,0.26,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3",12,0.26,education
+Niveau Terminal | Formation Professionnelle,11,0.24,education
+"Licence (LMD), Bac + 3 | Formation Professionnelle",11,0.24,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Doctorat",11,0.24,education
+Baccalauréat | TS Bac +2,11,0.24,education
+Non Diplômante,10,0.22,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2",10,0.22,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",10,0.22,education
+Niveau Secondaire | Niveau Terminal,9,0.2,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5",9,0.2,education
+Niveau Terminal | Baccalauréat | TS Bac +2,9,0.2,education
+Niveau Terminal | Niveau Secondaire,8,0.18,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat | Niveau Terminal",8,0.18,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2",8,0.18,education
+Niveau Terminal | TS Bac +2,8,0.18,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat",8,0.18,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",8,0.18,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4",8,0.18,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",8,0.18,education
+"Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",7,0.15,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",7,0.15,education
+Niveau Terminal | Baccalauréat,7,0.15,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Baccalauréat",7,0.15,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Formation Professionnelle",7,0.15,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | Formation Professionnelle,6,0.13,education
+"Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5",6,0.13,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Doctorat | Licence (LMD), Bac + 3",6,0.13,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",6,0.13,education
+TS Bac +2 | Baccalauréat | Niveau Terminal,5,0.11,education
+"Doctorat | Master 2, Ingéniorat, Bac + 5",5,0.11,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",5,0.11,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Master 2, Ingéniorat, Bac + 5",5,0.11,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle",5,0.11,education
+TS Bac +2 | Niveau Terminal,5,0.11,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle",5,0.11,education
+Formation Professionnelle | Certification | TS Bac +2,5,0.11,education
+"TS Bac +2 | Baccalauréat | Licence (LMD), Bac + 3",5,0.11,education
+Niveau Terminal | Baccalauréat | Niveau Secondaire,5,0.11,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",5,0.11,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Master 2, Ingéniorat, Bac + 5",5,0.11,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Doctorat",5,0.11,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2",5,0.11,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",5,0.11,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",5,0.11,education
+"Formation Professionnelle | Licence (LMD), Bac + 3",4,0.09,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",4,0.09,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",4,0.09,education
+Magistère Bac + 7 | Doctorat,4,0.09,education
+Universitaire Sans Diplôme,4,0.09,education
+"Master 1, Licence Bac + 4 | TS Bac +2",4,0.09,education
+"TS Bac +2 | Baccalauréat | Niveau Terminal | Licence (LMD), Bac + 3",4,0.09,education
+Niveau Secondaire | Niveau Terminal | TS Bac +2,4,0.09,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Universitaire Sans Diplôme",4,0.09,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Non Diplômante | Formation Professionnelle | Universitaire Sans Diplôme | Certification",4,0.09,education
+"TS Bac +2 | Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",4,0.09,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Magistère Bac + 7",4,0.09,education
+"Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",4,0.09,education
+"Master 2, Ingéniorat, Bac + 5 | Certification",4,0.09,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Formation Professionnelle",4,0.09,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat",3,0.07,education
+"Master 2, Ingéniorat, Bac + 5 | TS Bac +2",3,0.07,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | TS Bac +2",3,0.07,education
+Niveau Terminal | Baccalauréat | TS Bac +2 | Formation Professionnelle,3,0.07,education
+TS Bac +2 | Baccalauréat,3,0.07,education
+"Formation Professionnelle | TS Bac +2 | Licence (LMD), Bac + 3",3,0.07,education
+Baccalauréat | Niveau Terminal,3,0.07,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2",3,0.07,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",3,0.07,education
+"Formation Professionnelle | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",3,0.07,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",3,0.07,education
+Niveau Terminal | Certification,3,0.07,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",3,0.07,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | TS Bac +2",3,0.07,education
+TS Bac +2 | Formation Professionnelle | Universitaire Sans Diplôme,3,0.07,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",3,0.07,education
+Formation Professionnelle | Niveau Terminal,3,0.07,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",3,0.07,education
+Niveau Terminal | TS Bac +2 | Baccalauréat,3,0.07,education
+Formation Professionnelle | TS Bac +2,3,0.07,education
+"Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3",3,0.07,education
+"Baccalauréat | Licence (LMD), Bac + 3",3,0.07,education
+Niveau Secondaire | Non Diplômante,3,0.07,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",3,0.07,education
+"Master 2, Ingéniorat, Bac + 5 | Certification | Formation Professionnelle",2,0.04,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | TS Bac +2",2,0.04,education
+Niveau Terminal | TS Bac +2 | Niveau Secondaire,2,0.04,education
+"Licence (LMD), Bac + 3 | Certification",2,0.04,education
+"Formation Professionnelle | Master 2, Ingéniorat, Bac + 5 | Certification",2,0.04,education
+"Baccalauréat | TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",2,0.04,education
+Niveau Terminal | Niveau Secondaire | Formation Professionnelle,2,0.04,education
+"Licence (LMD), Bac + 3 | Universitaire Sans Diplôme",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification",2,0.04,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Universitaire Sans Diplôme | Formation Professionnelle | Certification",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Baccalauréat",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Doctorat",2,0.04,education
+"Formation Professionnelle | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",2,0.04,education
+"Baccalauréat | TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",2,0.04,education
+Formation Professionnelle | Niveau Secondaire,2,0.04,education
+"Baccalauréat | TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3",2,0.04,education
+"Baccalauréat | Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat",2,0.04,education
+Baccalauréat | Niveau Terminal | Universitaire Sans Diplôme | TS Bac +2,2,0.04,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3",2,0.04,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Niveau Terminal",2,0.04,education
+"TS Bac +2 | Formation Professionnelle | Certification | Licence (LMD), Bac + 3",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification",2,0.04,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5",2,0.04,education
+"Baccalauréat | Licence (LMD), Bac + 3 | TS Bac +2",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",2,0.04,education
+Baccalauréat | Formation Professionnelle,2,0.04,education
+"Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Licence (LMD), Bac + 3",2,0.04,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Doctorat",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Formation Professionnelle | Certification",2,0.04,education
+"Formation Professionnelle | Certification | TS Bac +2 | Licence (LMD), Bac + 3",2,0.04,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Formation Professionnelle,2,0.04,education
+Baccalauréat | Niveau Terminal | Niveau Secondaire,2,0.04,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",2,0.04,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Formation Professionnelle",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Formation Professionnelle",2,0.04,education
+"Licence (LMD), Bac + 3 | Baccalauréat",2,0.04,education
+"Niveau Terminal | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",2,0.04,education
+"TS Bac +2 | Master 1, Licence Bac + 4",2,0.04,education
+TS Bac +2 | Certification | Formation Professionnelle,2,0.04,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle | Certification",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",2,0.04,education
+Baccalauréat | TS Bac +2 | Formation Professionnelle,2,0.04,education
+"Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",2,0.04,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Formation Professionnelle",2,0.04,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification | Universitaire Sans Diplôme",2,0.04,education
+"Niveau Terminal | Master 1, Licence Bac + 4",2,0.04,education
+Niveau Secondaire | Formation Professionnelle,2,0.04,education
+TS Bac +2 | Niveau Terminal | Niveau Secondaire,2,0.04,education
+"Formation Professionnelle | Master 2, Ingéniorat, Bac + 5",2,0.04,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme",2,0.04,education
+Niveau Secondaire | Certification,1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Licence (LMD), Bac + 3",1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Doctorat | Master 1, Licence Bac + 4 | Magistère Bac + 7",1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Niveau Terminal",1,0.02,education
+"Certification | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante | Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Niveau Terminal | Niveau Secondaire",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Master 1, Licence Bac + 4",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Certification | Universitaire Sans Diplôme",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Baccalauréat | Formation Professionnelle",1,0.02,education
+"Licence (LMD), Bac + 3 | Baccalauréat | Master 1, Licence Bac + 4",1,0.02,education
+Certification | Niveau Secondaire,1,0.02,education
+Niveau Terminal | Formation Professionnelle | Niveau Secondaire | Baccalauréat | TS Bac +2 | Certification,1,0.02,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"Formation Professionnelle | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Master 1, Licence Bac + 4",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3",1,0.02,education
+"Certification | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante | Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Niveau Terminal | Niveau Secondaire | Baccalauréat",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle | Universitaire Sans Diplôme | Certification | Baccalauréat | Niveau Secondaire | Niveau Terminal",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Niveau Terminal",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Niveau Terminal",1,0.02,education
+"Formation Professionnelle | Certification | Universitaire Sans Diplôme | Magistère Bac + 7 | Doctorat | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3",1,0.02,education
+TS Bac +2 | Certification,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Niveau Terminal | Niveau Secondaire | Baccalauréat",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Baccalauréat | Niveau Terminal | Niveau Secondaire",1,0.02,education
+Niveau Secondaire | Niveau Terminal | TS Bac +2 | Certification | Non Diplômante,1,0.02,education
+"TS Bac +2 | Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+Niveau Terminal | Niveau Secondaire | Certification,1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Baccalauréat | Niveau Terminal",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | TS Bac +2",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Magistère Bac + 7",1,0.02,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Baccalauréat | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Baccalauréat | Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Formation Professionnelle | Universitaire Sans Diplôme,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Terminal | Niveau Secondaire | Baccalauréat",1,0.02,education
+"Niveau Terminal | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Not specified | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+"Certification | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+"Certification | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle | TS Bac +2",1,0.02,education
+"Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3",1,0.02,education
+"Doctorat | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+Niveau Terminal | Baccalauréat | Non Diplômante | Formation Professionnelle,1,0.02,education
+Certification | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante,1,0.02,education
+TS Bac +2 | Formation Professionnelle | Certification,1,0.02,education
+Formation Professionnelle | Baccalauréat | Certification | Universitaire Sans Diplôme,1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Formation Professionnelle | Certification",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Formation Professionnelle | Doctorat",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Baccalauréat | Niveau Terminal",1,0.02,education
+"Niveau Secondaire | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Universitaire Sans Diplôme | Certification,1,0.02,education
+"Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+"Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"Formation Professionnelle | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2",1,0.02,education
+"Formation Professionnelle | Universitaire Sans Diplôme | Certification | Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2",1,0.02,education
+"Baccalauréat | Niveau Terminal | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle | Universitaire Sans Diplôme | Certification | Non Diplômante",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Niveau Terminal",1,0.02,education
+Formation Professionnelle | Baccalauréat,1,0.02,education
+Niveau Secondaire | Niveau Terminal | TS Bac +2 | Formation Professionnelle,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+Universitaire Sans Diplôme | TS Bac +2 | Baccalauréat,1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Doctorat | Universitaire Sans Diplôme | Formation Professionnelle | Certification",1,0.02,education
+"TS Bac +2 | Formation Professionnelle | Licence (LMD), Bac + 3",1,0.02,education
+Non Diplômante | Niveau Secondaire | Niveau Terminal,1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Certification",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Universitaire Sans Diplôme | Certification",1,0.02,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Niveau Secondaire | Licence (LMD), Bac + 3 | Certification | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+Universitaire Sans Diplôme | Certification,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | TS Bac +2",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Master 1, Licence Bac + 4 | Doctorat",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification",1,0.02,education
+"Licence (LMD), Bac + 3 | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3",1,0.02,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+Baccalauréat | TS Bac +2 | Formation Professionnelle | Certification,1,0.02,education
+"Licence (LMD), Bac + 3 | Formation Professionnelle | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Non Diplômante,1,0.02,education
+Niveau Terminal | Baccalauréat | TS Bac +2 | Non Diplômante,1,0.02,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Formation Professionnelle",1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Doctorat | Magistère Bac + 7",1,0.02,education
+"Licence (LMD), Bac + 3 | Formation Professionnelle | Certification | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2",1,0.02,education
+"Universitaire Sans Diplôme | Certification | Non Diplômante | Formation Professionnelle | Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat",1,0.02,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Certification | Formation Professionnelle",1,0.02,education
+"Formation Professionnelle | Master 1, Licence Bac + 4",1,0.02,education
+"Licence (LMD), Bac + 3 | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Doctorat | Magistère Bac + 7",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Niveau Terminal",1,0.02,education
+TS Bac +2 | Baccalauréat | Niveau Terminal | Niveau Secondaire,1,0.02,education
+"Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Formation Professionnelle | Certification | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Magistère Bac + 7",1,0.02,education
+"TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3 | Universitaire Sans Diplôme | Baccalauréat",1,0.02,education
+Magistère Bac + 7,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Terminal",1,0.02,education
+"Baccalauréat | Universitaire Sans Diplôme | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+Non Diplômante | Formation Professionnelle | Certification | Niveau Secondaire | Niveau Terminal,1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Baccalauréat | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Formation Professionnelle | Certification",1,0.02,education
+"Master 1, Licence Bac + 4 | Baccalauréat | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"Niveau Terminal | Niveau Secondaire | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+Certification | Universitaire Sans Diplôme | Non Diplômante | Formation Professionnelle | Baccalauréat | Niveau Terminal | Niveau Secondaire,1,0.02,education
+Universitaire Sans Diplôme | Baccalauréat | Niveau Terminal | Niveau Secondaire,1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | TS Bac +2",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Doctorat",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification | Formation Professionnelle",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Universitaire Sans Diplôme | Formation Professionnelle,1,0.02,education
+Certification | Universitaire Sans Diplôme | Formation Professionnelle | Niveau Terminal | Niveau Secondaire,1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Doctorat | Formation Professionnelle",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Universitaire Sans Diplôme",1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Non Diplômante",1,0.02,education
+"Formation Professionnelle | TS Bac +2 | Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Baccalauréat | Niveau Terminal",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Formation Professionnelle,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Formation Professionnelle | Certification",1,0.02,education
+"Universitaire Sans Diplôme | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat | Niveau Terminal",1,0.02,education
+"Formation Professionnelle | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+TS Bac +2 | Niveau Terminal | Formation Professionnelle,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Baccalauréat | Niveau Terminal | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Baccalauréat | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+"Formation Professionnelle | Universitaire Sans Diplôme | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Niveau Terminal",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Baccalauréat | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3 | Niveau Secondaire",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+Niveau Terminal | Baccalauréat | Formation Professionnelle,1,0.02,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat | Licence (LMD), Bac + 3",1,0.02,education
+Niveau Terminal | Baccalauréat | TS Bac +2 | Formation Professionnelle | Universitaire Sans Diplôme,1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+"Baccalauréat | Niveau Terminal | Niveau Secondaire | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+Niveau Terminal | Baccalauréat | Universitaire Sans Diplôme,1,0.02,education
+"TS Bac +2 | Baccalauréat | Niveau Terminal | Niveau Secondaire | Licence (LMD), Bac + 3",1,0.02,education
+"Licence (LMD), Bac + 3 | Formation Professionnelle | Certification | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Baccalauréat",1,0.02,education
+Niveau Terminal | Formation Professionnelle | Certification,1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+Certification | Formation Professionnelle | Universitaire Sans Diplôme,1,0.02,education
+"TS Bac +2 | Formation Professionnelle | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Terminal",1,0.02,education
+"Certification | Formation Professionnelle | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"TS Bac +2 | Niveau Terminal | Licence (LMD), Bac + 3 | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Doctorat",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Certification | Formation Professionnelle",1,0.02,education
+Niveau Secondaire | TS Bac +2,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Terminal | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"Baccalauréat | Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+Niveau Terminal | Niveau Secondaire | TS Bac +2,1,0.02,education
+Niveau Terminal | TS Bac +2 | Formation Professionnelle,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Baccalauréat | Niveau Terminal | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"Niveau Terminal | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+Niveau Terminal | Niveau Secondaire | Baccalauréat | Certification | Universitaire Sans Diplôme | Formation Professionnelle,1,0.02,education
+"Licence (LMD), Bac + 3 | Niveau Terminal | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"Master 1, Licence Bac + 4 | TS Bac +2 | Magistère Bac + 7",1,0.02,education
+"Baccalauréat | TS Bac +2 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Licence (LMD), Bac + 3",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Certification",1,0.02,education
+TS Bac +2 | Niveau Terminal | Certification,1,0.02,education
+"Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Doctorat",1,0.02,education
+"Niveau Terminal | Licence (LMD), Bac + 3",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle",1,0.02,education
+"Not specified | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Baccalauréat | Non Diplômante | Formation Professionnelle,1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | TS Bac +2 | Formation Professionnelle",1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Doctorat | Magistère Bac + 7 | Master 1, Licence Bac + 4",1,0.02,education
+"TS Bac +2 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+Baccalauréat | TS Bac +2 | Universitaire Sans Diplôme,1,0.02,education
+"Licence (LMD), Bac + 3 | Niveau Terminal",1,0.02,education
+"Baccalauréat | Niveau Terminal | Licence (LMD), Bac + 3",1,0.02,education
+Doctorat | Magistère Bac + 7,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat",1,0.02,education
+"Master 1, Licence Bac + 4 | TS Bac +2 | Certification | Formation Professionnelle",1,0.02,education
+TS Bac +2 | Niveau Terminal | Baccalauréat,1,0.02,education
+"Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Terminal | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Certification | Universitaire Sans Diplôme",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | TS Bac +2 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3",1,0.02,education
+Formation Professionnelle | Universitaire Sans Diplôme,1,0.02,education
+Niveau Terminal | Formation Professionnelle | Universitaire Sans Diplôme | Certification | TS Bac +2,1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Certification | Formation Professionnelle",1,0.02,education
+Niveau Secondaire | Niveau Terminal | Certification | Formation Professionnelle,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Doctorat | Magistère Bac + 7",1,0.02,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Formation Professionnelle | Certification",1,0.02,education
+"Licence (LMD), Bac + 3 | Baccalauréat | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Non Diplômante | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Baccalauréat | Formation Professionnelle",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Doctorat | Magistère Bac + 7",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification | Formation Professionnelle",1,0.02,education
+"Licence (LMD), Bac + 3 | Baccalauréat | TS Bac +2",1,0.02,education
+"Niveau Terminal | Niveau Secondaire | Licence (LMD), Bac + 3",1,0.02,education
+"Niveau Terminal | Baccalauréat | Niveau Secondaire | TS Bac +2 | Licence (LMD), Bac + 3",1,0.02,education
+"Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5 | Doctorat",1,0.02,education
+"Formation Professionnelle | TS Bac +2 | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Licence (LMD), Bac + 3 | Niveau Terminal | Certification",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Formation Professionnelle",1,0.02,education
+"TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Universitaire Sans Diplôme",1,0.02,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Certification",1,0.02,education
+TS Bac +2 | Niveau Secondaire | Niveau Terminal,1,0.02,education
+"Formation Professionnelle | Certification | Universitaire Sans Diplôme | Non Diplômante | Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | TS Bac +2 | Baccalauréat | Niveau Terminal | Niveau Secondaire",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante | Doctorat | Magistère Bac + 7",1,0.02,education
+"Magistère Bac + 7 | Master 1, Licence Bac + 4",1,0.02,education
+Formation Professionnelle | Certification | Baccalauréat | TS Bac +2,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Formation Professionnelle | Niveau Terminal",1,0.02,education
+"Doctorat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7",1,0.02,education
+Niveau Terminal | Niveau Secondaire | Baccalauréat | TS Bac +2 | Non Diplômante | Formation Professionnelle | Certification | Universitaire Sans Diplôme,1,0.02,education
+"Certification | Niveau Secondaire | Baccalauréat | Niveau Terminal | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Universitaire Sans Diplôme | Formation Professionnelle",1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Certification | Licence (LMD), Bac + 3 | TS Bac +2",1,0.02,education
+"Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Niveau Secondaire",1,0.02,education
+"Certification | Universitaire Sans Diplôme | Formation Professionnelle | Non Diplômante | Doctorat | Magistère Bac + 7 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4 | Niveau Terminal | Niveau Secondaire",1,0.02,education
+"Certification | Licence (LMD), Bac + 3 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+TS Bac +2 | Formation Professionnelle | Certification | Baccalauréat | Niveau Terminal,1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme | Certification | Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2",1,0.02,education
+"Baccalauréat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5",1,0.02,education
+"Licence (LMD), Bac + 3 | Formation Professionnelle | TS Bac +2 | Master 1, Licence Bac + 4",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme | Certification | Non Diplômante | Doctorat | Magistère Bac + 7",1,0.02,education
+Niveau Secondaire | Niveau Terminal | TS Bac +2 | Baccalauréat,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Certification | Formation Professionnelle | Universitaire Sans Diplôme",1,0.02,education
+Non Diplômante | Formation Professionnelle,1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Formation Professionnelle | Universitaire Sans Diplôme | Certification",1,0.02,education
+"Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4",1,0.02,education
+"Certification | Licence (LMD), Bac + 3",1,0.02,education
+Certification | TS Bac +2,1,0.02,education
+"Master 1, Licence Bac + 4 | Licence (LMD), Bac + 3 | Baccalauréat | TS Bac +2 | Universitaire Sans Diplôme | Formation Professionnelle | Certification",1,0.02,education
+"Certification | Master 1, Licence Bac + 4",1,0.02,education
+"Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Licence (LMD), Bac + 3 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"Licence (LMD), Bac + 3 | TS Bac +2 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Magistère Bac + 7 | Doctorat",1,0.02,education
+"Niveau Terminal | TS Bac +2 | Niveau Secondaire | Licence (LMD), Bac + 3",1,0.02,education
+"Niveau Secondaire | Niveau Terminal | Baccalauréat | TS Bac +2 | Licence (LMD), Bac + 3 | Master 1, Licence Bac + 4 | Master 2, Ingéniorat, Bac + 5 | Formation Professionnelle | Universitaire Sans Diplôme | Certification | Non Diplômante",1,0.02,education
+TS Bac +2 | Formation Professionnelle | Certification | Universitaire Sans Diplôme,1,0.02,education
+Certification | Formation Professionnelle | TS Bac +2,1,0.02,education
+3 À 5 Ans,1430,31.48,experience
+1 À 2 Ans,704,15.5,experience
+6 À 10 Ans,504,11.09,experience
+1 À 2 Ans | 3 À 5 Ans,486,10.7,experience
+3 À 5 Ans | 6 À 10 Ans,301,6.63,experience
+Plus de 10 Ans,180,3.96,experience
+6 À 10 Ans | Plus de 10 Ans,114,2.51,experience
+Moins D’un An,108,2.38,experience
+Sans Expérience,88,1.94,experience
+Moins D’un An | 1 À 2 Ans,79,1.74,experience
+3 À 5 Ans | 1 À 2 Ans,74,1.63,experience
+6 À 10 Ans | 3 À 5 Ans,53,1.17,experience
+3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans,50,1.1,experience
+1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans,50,1.1,experience
+Sans Expérience | Moins D’un An | 1 À 2 Ans,45,0.99,experience
+1 À 2 Ans | Moins D’un An,37,0.81,experience
+Sans Expérience | Moins D’un An,33,0.73,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans,26,0.57,experience
+Sans Expérience | Moins D’un An | 1 À 2 Ans | 3 À 5 Ans,20,0.44,experience
+Moins D’un An | Sans Expérience,12,0.26,experience
+3 À 5 Ans | 1 À 2 Ans | 6 À 10 Ans,11,0.24,experience
+Plus de 10 Ans | 6 À 10 Ans,10,0.22,experience
+1 À 2 Ans | Moins D’un An | 3 À 5 Ans,10,0.22,experience
+1 À 2 Ans | 3 À 5 Ans | Moins D’un An,8,0.18,experience
+1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans,7,0.15,experience
+Moins D’un An | Sans Expérience | 1 À 2 Ans,7,0.15,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans,7,0.15,experience
+1 À 2 Ans | Moins D’un An | Sans Expérience,6,0.13,experience
+Moins D’un An | 1 À 2 Ans | Sans Expérience,6,0.13,experience
+3 À 5 Ans | 6 À 10 Ans | 1 À 2 Ans,6,0.13,experience
+Sans Expérience | Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans,5,0.11,experience
+1 À 2 Ans | Sans Expérience | Moins D’un An,4,0.09,experience
+Sans Expérience | 1 À 2 Ans,4,0.09,experience
+6 À 10 Ans | Plus de 10 Ans | 3 À 5 Ans,3,0.07,experience
+Moins D’un An | Sans Expérience | 1 À 2 Ans | 3 À 5 Ans,3,0.07,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | Sans Expérience,3,0.07,experience
+Sans Expérience | Moins D’un An | 3 À 5 Ans | 1 À 2 Ans,3,0.07,experience
+1 À 2 Ans | 3 À 5 Ans | Moins D’un An | Sans Expérience,3,0.07,experience
+1 À 2 Ans | Moins D’un An | 3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans,2,0.04,experience
+Sans Expérience | 3 À 5 Ans,2,0.04,experience
+Sans Expérience | Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans,2,0.04,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans,2,0.04,experience
+3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans | 1 À 2 Ans,2,0.04,experience
+Sans Expérience | 1 À 2 Ans | 3 À 5 Ans,2,0.04,experience
+1 À 2 Ans | Sans Expérience | Moins D’un An | 3 À 5 Ans,2,0.04,experience
+3 À 5 Ans | 1 À 2 Ans | Moins D’un An,2,0.04,experience
+6 À 10 Ans | 3 À 5 Ans | Plus de 10 Ans,2,0.04,experience
+1 À 2 Ans | Sans Expérience,2,0.04,experience
+3 À 5 Ans | 1 À 2 Ans | 6 À 10 Ans | Plus de 10 Ans,2,0.04,experience
+1 À 2 Ans | 3 À 5 Ans | Sans Expérience,2,0.04,experience
+Sans Expérience | 3 À 5 Ans | 1 À 2 Ans | Moins D’un An,2,0.04,experience
+3 À 5 Ans | 1 À 2 Ans | Moins D’un An | Sans Expérience,1,0.02,experience
+3 À 5 Ans | 1 À 2 Ans | Moins D’un An | 6 À 10 Ans | Plus de 10 Ans,1,0.02,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | Plus de 10 Ans | 6 À 10 Ans,1,0.02,experience
+Sans Expérience | Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | Plus de 10 Ans | 6 À 10 Ans,1,0.02,experience
+3 À 5 Ans | Plus de 10 Ans,1,0.02,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | Sans Expérience | 6 À 10 Ans | Plus de 10 Ans,1,0.02,experience
+Sans Expérience | 1 À 2 Ans | 3 À 5 Ans | Moins D’un An,1,0.02,experience
+Moins D’un An | 1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans | Sans Expérience,1,0.02,experience
+1 À 2 Ans | 6 À 10 Ans,1,0.02,experience
+3 À 5 Ans | 6 À 10 Ans | 1 À 2 Ans | Moins D’un An | Sans Expérience,1,0.02,experience
+Moins D’un An | 1 À 2 Ans | Sans Expérience | 3 À 5 Ans,1,0.02,experience
+3 À 5 Ans | Sans Expérience | Moins D’un An | 1 À 2 Ans,1,0.02,experience
+3 À 5 Ans | Moins D’un An | 1 À 2 Ans,1,0.02,experience
+1 À 2 Ans | 3 À 5 Ans | Moins D’un An | 6 À 10 Ans | Plus de 10 Ans,1,0.02,experience
+1 À 2 Ans | 3 À 5 Ans | 6 À 10 Ans | Plus de 10 Ans | Moins D’un An,1,0.02,experience
+1 À 2 Ans | 3 À 5 Ans | Sans Expérience | Moins D’un An,1,0.02,experience
+1 À 2 Ans | Moins D’un An | Sans Expérience | 3 À 5 Ans,1,0.02,experience
